@@ -64,6 +64,19 @@ OUT = (os.path.join(REPO, "output", "vb_dashboard.html") if PUBLIC
        else os.path.join(REPO, "Cody", "START-HERE.html"))
 SEASON = 2026
 
+def official_bracket():
+    """The NCAA's own bracket (scripts/crawl_bracket.py), or None before it exists.
+    Only a whole tree is used: 63 slots with the first round filled. A partial
+    file renders nothing rather than a half-drawn bracket."""
+    b = load("data/raw/%d/ncaa_bracket.json" % SEASON)
+    if not b or len(b.get("games") or []) != 63:
+        return None
+    if sum(1 for g in b["games"] if g.get("round") == 1 and len(g.get("teams") or []) == 2) < 32:
+        return None
+    return {"meta": {"fetched_utc": b["meta"].get("fetched_utc"), "rounds": b["meta"].get("rounds") or {}},
+            "games": b["games"]}
+
+
 def load(p, default=None):
     path = os.path.join(REPO, p)
     return json.load(open(path)) if os.path.exists(path) else default
@@ -9568,6 +9581,7 @@ def build():
         .replace("{{COMMITTEE_SCRIPT}}", _cparts.get("script", "")) \
         .replace("{{BRACKET_NOTE}}", _br_note) \
         .replace("{{TOP16_REGIONS_JSON}}", json.dumps([list(g) for g in __import__("committee_field").TOP16_REGIONS])) \
+        .replace("{{OFFICIAL_BRACKET_JSON}}", json.dumps(official_bracket())) \
         .replace("{{AQ_MECH}}", aq_mech) \
         .replace("{{RANK_ROWS}}", "".join(rrows)) \
         .replace("{{LEDGER_JSON}}", json.dumps(ledger)) \
@@ -13457,7 +13471,14 @@ body.mdlopen{overflow:hidden}
 
 /* ---- bracket, drawn like the official one ---- */
 .bregions{display:none}
-@media (max-width:560px){#brkview .bwrap{display:none}#brkview .bregions{display:block}}
+@media (max-width:560px){#brkview .bwrap{display:none}#brkview .bregions{display:block}
+  #brkofficial .bwrap{display:none}#brkofficial .bregions{display:block}}
+.brofh{margin:4px 0 6px}
+.brprojh{margin:34px 0 6px;padding-top:18px;border-top:1px solid var(--line)}
+.bgame.oblive{border-color:var(--live);box-shadow:0 0 0 1px var(--live) inset}
+#brkofficial .bregpick{grid-template-columns:repeat(2,minmax(0,1fr))}
+#brkofficial .bregpick .segb[data-ok="f"]{grid-column:1/-1}
+#brkofficial .bpod .bgame{margin-top:6px}
 .bregpick{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:4px 0 12px}
 .bregpick .segb{min-height:40px;white-space:normal;line-height:1.15}
 .bpod{margin:0 0 14px}
@@ -16477,6 +16498,11 @@ details.rkcmp[open]>summary{border-color:var(--amber)}
 </section>
 
 <section id="v-bracket" hidden>
+  <!-- 2026-12-04 (Cody: "the real live bracket on the site and the teams' seeds"): the OFFICIAL
+       bracket leads once the committee has announced it; the pre-selection projection stays below,
+       under a heading that says what it is. -->
+  <div id="brkofficial"></div>
+  <h2 id="brprojh" class="brprojh" hidden>Before Selection Sunday: our projected field</h2>
 {{CUTLINE_HTML}}
   <!-- mail 114: SCENARIO, REGIONAL NO.1s, BRACKET, BUBBLE -- then everything else behind a named fold.
        Cody's screenshots showed a wall of method before the bracket. Nothing below was dropped: the method,
@@ -26250,6 +26276,9 @@ function deskApply(j) {
      Cody saw exactly that and called the page a mess. It was. */
   { const _y = window.scrollY;   /* B1: an update never moves the reader */
     if (typeof renderScoreboard === 'function') renderScoreboard();
+    /* the official bracket overlays live scores too; only redrawn while its tab is open */
+    const _bs = document.getElementById('v-bracket');
+    if (_bs && !_bs.hidden && typeof renderOfficialBracket === 'function') { renderOfficialBracket(); drawBracketLines(); }
     if (window.scrollY !== _y) window.scrollTo(0, _y); }
   /* ⚠ AND THE LEDGER, WHICH IS THE SAME BUG ONE VIEW ACROSS. The note above
      says the Scoreboard was "the one view the poll never told" -- it was not.
@@ -26525,6 +26554,116 @@ function renderBracket() {
       x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
     host.querySelectorAll('.breg').forEach(x => { x.hidden = x.dataset.rq !== b.dataset.rq; });
   }));
+}
+
+/* ---- THE OFFICIAL BRACKET (Cody, 2026-12-04) ----------------------------
+   The NCAA's own tree from scripts/crawl_bracket.py: every slot, the seed LINE
+   exactly as printed (1-8 per region; unseeded teams carry none), set scores
+   and winners. Refetched each refresh; between refreshes the 60s live poll
+   overlays the score of a match in progress or just finished, matched on the
+   game id both sources share. An empty later-round slot stays EMPTY -- it is
+   never filled with a projected team (R5). Region names are blank in the
+   source, so a region is named for its line-1 seed, which is what it is. */
+const OFFICIAL_BRACKET = {{OFFICIAL_BRACKET_JSON}};
+function obOverlay(g) {
+  /* a copy of the slot's teams with the live poll's score laid over it */
+  const lv = LIVE_BY_ID[g.gid];
+  const ts = (g.teams || []).map(t => Object.assign({}, t));
+  let live = false;
+  if (lv && ts.length === 2 && (lv.state === 'live' || lv.state === 'final')) {
+    ts.forEach(t => {
+      const sets = t.team === lv.home ? lv.home_sets : t.team === lv.away ? lv.away_sets : null;
+      if (sets !== null && sets !== undefined && sets !== '') t.score = +sets;
+    });
+    if (lv.state === 'live' && g.state !== 'F') live = true;
+    if (lv.state === 'final' && ts.every(t => t.score !== null && t.score !== undefined)) {
+      const hi = Math.max(ts[0].score, ts[1].score);
+      if (ts[0].score !== ts[1].score) ts.forEach(t => { t.winner = t.score === hi; });
+    }
+  }
+  return { ts: ts, live: live, done: g.state === 'F' || (lv && lv.state === 'final') };
+}
+function renderOfficialBracket() {
+  const host = document.getElementById('brkofficial');
+  if (!host || !OFFICIAL_BRACKET) return;
+  const byRound = {};
+  OFFICIAL_BRACKET.games.forEach(g => { (byRound[g.round] = byRound[g.round] || []).push(g); });
+  Object.values(byRound).forEach(a => a.sort((x, y) => x.slot - y.slot));
+  const title = r => (OFFICIAL_BRACKET.meta.rounds || {})[String(r)] || ('Round ' + r);
+  const side = (t, o) => {
+    if (!t) return '<div class="bside empty"><span class="bsd"></span><span class="bnm">&nbsp;</span>' +
+                   '<span class="bsc"></span></div>';
+    const has = t.score !== null && t.score !== undefined;
+    const cls = o.done && has ? (t.winner ? 'won' : 'lost') : '';
+    const _tc = (COLORS[t.team] || {}).primary;
+    return '<div class="bside ' + cls + '" data-team="' + esc(t.team) + '"' + (_tc ? ' style="--tc:' + _tc + '"' : '') + '>' +
+      '<span class="bsd"' + (t.seed ? ' title="seed ' + t.seed + ' in this region"' : '') + '>' + (t.seed || '') + '</span>' +
+      logo(t.team) + '<span class="bnm" title="' + esc(t.team) + (t.seed ? ' — seed ' + t.seed : ' — unseeded') + '">' +
+      esc(t.team) + '</span><span class="bsc">' + (has ? t.score : '') + '</span></div>';
+  };
+  const game = g => {
+    const o = obOverlay(g);
+    const top = o.ts.find(t => t.top) || (o.ts.length === 2 ? o.ts[0] : null);
+    const bot = o.ts.find(t => t !== top && !t.top) || (o.ts.length === 2 ? o.ts.find(t => t !== top) : null);
+    /* one team known: it sits on the side the bracket gives it */
+    const a = o.ts.length === 1 ? (o.ts[0].top ? o.ts[0] : null) : top;
+    const b = o.ts.length === 1 ? (o.ts[0].top ? null : o.ts[0]) : bot;
+    return '<div class="bgame' + (o.live ? ' oblive' : '') + '" data-slot="' + g.slot + '" data-match="' + esc(g.gid) + '">' +
+      side(a, o) + side(b, o) + '</div>';
+  };
+  const col = (r, gs) => '<div class="bcol"><div class="bhd">' + esc(title(r)) + '</div>' +
+    '<div class="bgames">' + gs.map(game).join('') + '</div></div>';
+  const half = (lo, mirror) => {
+    const cols = [1, 2, 3, 4, 5].map(r => {
+      const all = byRound[r] || [], n = all.length / 2;
+      return col(r, lo ? all.slice(0, n) : all.slice(n));
+    });
+    if (mirror) cols.reverse();
+    return '<div class="bhalf' + (mirror ? ' mirror' : '') + '">' + cols.join('') + '</div>';
+  };
+  const fin = (byRound[6] || [])[0];
+  const champ = fin && obOverlay(fin).ts.find(t => t.winner && obOverlay(fin).done);
+  /* regions, named for the line-1 seed */
+  const regionName = k => {
+    const one = (byRound[1] || []).filter(g => g.region === k)
+      .map(g => g.teams.find(t => t.seed === 1)).find(Boolean);
+    return one ? one.team + ' region' : 'Region ' + (k + 1);
+  };
+  const regionView = '<div class="bregions">' +
+    '<div class="seg bregpick" role="tablist" aria-label="Region">' +
+    [0, 1, 2, 3].map(k => '<button type="button" class="segb' + (k ? '' : ' on') + '" data-ok="' + k +
+      '" role="tab" aria-selected="' + (k ? 'false' : 'true') + '">' + esc(regionName(k)) + '</button>').join('') +
+    '<button type="button" class="segb" data-ok="f" role="tab" aria-selected="false">Final Four</button></div>' +
+    [0, 1, 2, 3].map(k => '<div class="breg" data-ok="' + k + '"' + (k ? ' hidden' : '') + '>' +
+      [1, 2, 3, 4].map(r => '<div class="bpod"><div class="bpodh">' + esc(title(r)) + '</div>' +
+        (byRound[r] || []).filter(g => g.region === k).map(game).join('') + '</div>').join('') + '</div>').join('') +
+    '<div class="breg" data-ok="f" hidden>' + [5, 6].map(r => '<div class="bpod"><div class="bpodh">' + esc(title(r)) +
+      '</div>' + (byRound[r] || []).map(game).join('') + '</div>').join('') + '</div></div>';
+  const nFinal = OFFICIAL_BRACKET.games.filter(g => obOverlay(g).done).length;
+  const fetched = OFFICIAL_BRACKET.meta.fetched_utc ? new Date(OFFICIAL_BRACKET.meta.fetched_utc) : null;
+  const keep = host.querySelector('.breg:not([hidden])');
+  const keepOk = keep ? keep.dataset.ok : null;
+  host.innerHTML =
+    '<h2 class="brofh">2026 NCAA Tournament &mdash; official bracket</h2>' +
+    '<p class="lead">The committee&rsquo;s 2026 bracket as the NCAA publishes it, with each team&rsquo;s <b>seed in its region</b> ' +
+    '(1&ndash;8; unseeded teams carry none) and the sets each side won. ' + nFinal + ' of 63 matches decided. ' +
+    'Later rounds fill in as winners advance; nothing is projected into an empty slot.' +
+    (fetched ? ' Bracket read ' + fetched.toLocaleString('en-US', { timeZone: 'America/Los_Angeles', month: 'short',
+      day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' PT; live scores update every minute.' : '') + '</p>' +
+    '<div class="bwrap">' + half(true, false) +
+      '<div class="bfinal"><div class="bhd">' + esc(title(6)) + '</div>' + (fin ? game(fin) : '') +
+        '<div class="bchamp">2026 national champion</div>' +
+        '<div class="bcbox">' + (champ ? logo(champ.team) + ' ' + esc(champ.team) : '&mdash;') + '</div></div>' +
+      half(false, true) + '</div>' + regionView;
+  host.querySelectorAll('.bregpick [data-ok]').forEach(b => b.addEventListener('click', () => {
+    host.querySelectorAll('.bregpick [data-ok]').forEach(x => {
+      x.classList.toggle('on', x === b); x.setAttribute('aria-selected', x === b ? 'true' : 'false'); });
+    host.querySelectorAll('.breg').forEach(x => { x.hidden = x.dataset.ok !== b.dataset.ok; });
+  }));
+  /* a poll re-render keeps the region the reader picked */
+  if (keepOk !== null) { const b = host.querySelector('.bregpick [data-ok="' + keepOk + '"]'); if (b) b.click(); }
+  const ph = document.getElementById('brprojh');
+  if (ph) ph.hidden = false;
 }
 
 /* ---- published polls: the AVCA coaches poll and the NCAA RPI, as published,
@@ -29818,14 +29957,17 @@ document.getElementById('rbody').addEventListener('click', e => {
    "where does round 3 sit" is the browser's job, not mine. Redrawn on resize
    and whenever the tab is opened, because a box measured while its section is
    `hidden` has no size at all. */
+/* Two trees can be on the tab now (the official bracket and the projection): draw each. */
 function drawBracketLines(tries) {
-  const wrap = document.querySelector('#brkview .bwrap');
+  document.querySelectorAll('#v-bracket .bwrap').forEach(w => drawBracketLinesIn(w, tries));
+}
+function drawBracketLinesIn(wrap, tries) {
   if (!wrap) return;
   /* A box inside a hidden section measures as zero. Rather than trying to catch
      the exact frame after the section is revealed -- three attempts, three
      misses -- notice the zero and come back. */
   if (!wrap.getBoundingClientRect().width) {
-    if ((tries || 0) < 20) setTimeout(function () { drawBracketLines((tries || 0) + 1); }, 50);
+    if ((tries || 0) < 20) setTimeout(function () { drawBracketLinesIn(wrap, (tries || 0) + 1); }, 50);
     return;
   }
   wrap.querySelectorAll('svg.blines').forEach(el => el.remove());
@@ -29877,6 +30019,7 @@ function drawBracketLines(tries) {
 addEventListener('resize', drawBracketLines);
 
 renderBracket();
+renderOfficialBracket();
 /* DRAW WHEN THE SECTION IS REVEALED. Three attempts got this wrong and each
    failure was the same shape -- watching a proxy instead of the condition:
      * rAF after the tab click: fired before the section was un-hidden;

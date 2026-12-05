@@ -43,8 +43,13 @@ for v, c in views.items():
         check(all(not r["proj"] for r in c["resumes"].values()), "now: no projection inputs in today's view")
     else:
         check(any(r["proj"] for r in c["resumes"].values()), "%s: projection inputs present and separate" % v)
-    if v == "post":
+    if v == "post" and scen.get("games"):
         check(any(m[6] == "conference tournament scenario" for r in c["resumes"].values() for m in r["proj"]), "post: scenario tournament matches labelled")
+    elif v == "post":
+        # ⚠ SEASON PHASE: with every conference tournament played there is no scenario match to label,
+        # and none may appear (a label with nothing behind it would be invented)
+        check(not any(m[6] == "conference tournament scenario" for r in c["resumes"].values() for m in r["proj"]),
+              "post: no conference tournament left, so no scenario match is labelled")
     # opponent ranks are this view's ranks
     rk = dict((b["team"], b["rank"]) for b in bd)
     mis = [(t, m[1]) for t, r in c["resumes"].items() for m in r["actual"] if m[1] in rk and m[4] != rk[m[1]]]

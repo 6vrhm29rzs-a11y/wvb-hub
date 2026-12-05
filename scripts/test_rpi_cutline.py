@@ -68,7 +68,13 @@ for r in [x for x in F if x["bid"] == "AQ"]:
                if x["ckey"] == ck and norm(x["team"]) not in inel and norm(x["team"]) not in _aq["eliminated"])
     if norm(r["team"]) in _aq["eliminated"] or abs((proj[r["team"]]["ppct"] or 0) - best) > 1e-12:
         bad.append(r["team"])
-check(not bad and pm["upcoming_conf_matches"] > 0, "every AQ is its league's real champion, or else its likeliest tournament champion, or else its best projected record among teams still alive (%d upcoming conference matches used)%s" % (pm["upcoming_conf_matches"], " -- " + ", ".join(bad) if bad else ""))
+# ⚠ SEASON PHASE (2026-12-04): once every conference tournament is played there are NO upcoming
+# conference matches to project, and requiring some failed a correct build. The phase is read from
+# the data (the scenario has no games left), never from the calendar.
+_conf_open = bool(B.conf_tournaments(teams)[1].get("games")) or pm["upcoming_conf_matches"] > 0
+if not _conf_open:
+    print("  -- every conference tournament is complete: the AQs below are checked against real champions only")
+check(not bad and (pm["upcoming_conf_matches"] > 0 or not _conf_open), "every AQ is its league's real champion, or else its likeliest tournament champion, or else its best projected record among teams still alive (%d upcoming conference matches used)%s" % (pm["upcoming_conf_matches"], " -- " + ", ".join(bad) if bad else ""))
 # missing-data: a conference with no projection -> its slot is held open, not converted to an extra at-large
 real_p = B.project_conf_champions
 def no_bigten(rpi):
@@ -85,8 +91,13 @@ try:
 finally:
     B.project_conf_champions = real_p
     B._ct_favourites = real_f
-check(len(c2["unresolved_aq"]) == 1 and c2["n_al"] == c["n_al"] and len(c2["field"]) == 63,
-      "a missing AQ is reported as an unresolved slot and NOT filled by an extra at-large (%s)" % c2["unresolved_aq"])
+if _conf_open or _aq["champions"].get(norm("Nebraska")) is None:
+    check(len(c2["unresolved_aq"]) == 1 and c2["n_al"] == c["n_al"] and len(c2["field"]) == 63,
+          "a missing AQ is reported as an unresolved slot and NOT filled by an extra at-large (%s)" % c2["unresolved_aq"])
+else:
+    # a decided league needs no projection, so removing its projection must change NOTHING
+    check(not c2["unresolved_aq"] and len(c2["field"]) == 64,
+          "with the Big Ten title decided, a missing projection leaves the real champion's bid in place (%s)" % c2["unresolved_aq"])
 
 # projected end-of-regular-season RPI (Cody 2026-11-05): same formula, remaining matches to the forecast favourite
 fut, fm = B.rpi_futures()

@@ -1,120 +1,128 @@
 {
  "meta": {
   "issuance": "first-issued",
-  "scored": 4669,
-  "logged_after_tipoff_excluded": 18,
+  "scored": 4753,
+  "logged_after_tipoff_excluded": 39,
   "timing_unverifiable_excluded": 0,
   "team_mismatch_excluded": 85,
-  "predictions_on_record": 4880,
-  "brier": 0.1858,
-  "favourite_correct": 3366,
-  "favourite_correct_pct": 72.1,
+  "predictions_on_record": 4942,
+  "brier": 0.1848,
+  "favourite_correct": 3436,
+  "favourite_correct_pct": 72.3,
   "by_model_version": {
-   "unversioned": 4627,
+   "unversioned": 4669,
    "470db00+uncommitted-scripts": 2,
-   "6d4eb4e0+uncommitted-scripts": 40
+   "6d4eb4e0+uncommitted-scripts": 48,
+   "dbe43058+uncommitted-scripts": 1,
+   "a7cc73e9": 10,
+   "a7cc73e9+uncommitted-scripts": 2,
+   "7a2f2d48": 21
   },
   "season": 2026,
   "source_tier": "DERIVED",
-  "results_available": 4923,
-  "as_of_utc": "2026-11-24T03:06:36Z",
+  "results_available": 5029,
+  "as_of_utc": "2026-12-05T04:20:47Z",
   "what_this_is": "Recorded forecast performance by issuance stream, as of as_of_utc. Timing is checked against the feed's LISTED start, not the actual first serve; rows logged before 2026-09-26 carry no model version. Not a certified held-out test of any single model version.",
   "brier_reference": "0.25 is what saying 50% to everything scores"
  },
  "calibration": [
   {
    "range": "50-60%",
-   "n": 794,
+   "n": 809,
    "said": 55.0,
-   "happened": 53.4
+   "happened": 53.6
   },
   {
    "range": "60-70%",
-   "n": 787,
+   "n": 801,
    "said": 64.9,
-   "happened": 60.6
+   "happened": 60.7
   },
   {
    "range": "70-80%",
-   "n": 792,
+   "n": 803,
    "said": 75.0,
-   "happened": 66.5
+   "happened": 66.7
   },
   {
    "range": "80-90%",
-   "n": 911,
-   "said": 85.3,
-   "happened": 75.9
+   "n": 934,
+   "said": 85.2,
+   "happened": 76.3
   },
   {
    "range": "90-101%",
-   "n": 1385,
+   "n": 1406,
    "said": 95.8,
-   "happened": 90.0
+   "happened": 90.1
   }
  ],
  "streams": {
   "first_issued": {
    "meta": {
     "issuance": "first-issued",
-    "scored": 4669,
-    "logged_after_tipoff_excluded": 18,
+    "scored": 4753,
+    "logged_after_tipoff_excluded": 39,
     "timing_unverifiable_excluded": 0,
     "team_mismatch_excluded": 85,
-    "predictions_on_record": 4880,
-    "brier": 0.1858,
-    "favourite_correct": 3366,
-    "favourite_correct_pct": 72.1,
+    "predictions_on_record": 4942,
+    "brier": 0.1848,
+    "favourite_correct": 3436,
+    "favourite_correct_pct": 72.3,
     "by_model_version": {
-     "unversioned": 4627,
+     "unversioned": 4669,
      "470db00+uncommitted-scripts": 2,
-     "6d4eb4e0+uncommitted-scripts": 40
+     "6d4eb4e0+uncommitted-scripts": 48,
+     "dbe43058+uncommitted-scripts": 1,
+     "a7cc73e9": 10,
+     "a7cc73e9+uncommitted-scripts": 2,
+     "7a2f2d48": 21
     }
    },
    "calibration": [
     {
      "range": "50-60%",
-     "n": 794,
+     "n": 809,
      "said": 55.0,
-     "happened": 53.4
+     "happened": 53.6
     },
     {
      "range": "60-70%",
-     "n": 787,
+     "n": 801,
      "said": 64.9,
-     "happened": 60.6
+     "happened": 60.7
     },
     {
      "range": "70-80%",
-     "n": 792,
+     "n": 803,
      "said": 75.0,
-     "happened": 66.5
+     "happened": 66.7
     },
     {
      "range": "80-90%",
-     "n": 911,
-     "said": 85.3,
-     "happened": 75.9
+     "n": 934,
+     "said": 85.2,
+     "happened": 76.3
     },
     {
      "range": "90-101%",
-     "n": 1385,
+     "n": 1406,
      "said": 95.8,
-     "happened": 90.0
+     "happened": 90.1
     }
    ]
   },
   "last_pre_match": {
    "meta": {
     "issuance": "last-pre-match",
-    "scored": 2489,
+    "scored": 2562,
     "logged_after_tipoff_excluded": 0,
     "timing_unverifiable_excluded": 0,
     "team_mismatch_excluded": 14,
-    "predictions_on_record": 2503,
-    "brier": 0.1538,
-    "favourite_correct": 1913,
-    "favourite_correct_pct": 76.9,
+    "predictions_on_record": 2576,
+    "brier": 0.1528,
+    "favourite_correct": 1974,
+    "favourite_correct_pct": 77.0,
     "by_model_version": {
      "5f46398+uncommitted-scripts": 326,
      "fb642d7": 9,
@@ -122,38 +130,41 @@
      "470db00+uncommitted-scripts": 1176,
      "391ee24": 6,
      "de49d9c+uncommitted-scripts": 44,
-     "6d4eb4e0+uncommitted-scripts": 694,
-     "dbe43058+uncommitted-scripts": 1
+     "6d4eb4e0+uncommitted-scripts": 697,
+     "dbe43058+uncommitted-scripts": 4,
+     "a7cc73e9": 18,
+     "a7cc73e9+uncommitted-scripts": 6,
+     "7a2f2d48": 43
     }
    },
    "calibration": [
     {
      "range": "50-60%",
-     "n": 486,
+     "n": 497,
      "said": 54.9,
      "happened": 52.7
     },
     {
      "range": "60-70%",
-     "n": 469,
+     "n": 483,
      "said": 65.0,
-     "happened": 68.2
+     "happened": 68.3
     },
     {
      "range": "70-80%",
-     "n": 435,
+     "n": 444,
      "said": 75.1,
-     "happened": 73.8
+     "happened": 74.1
     },
     {
      "range": "80-90%",
-     "n": 504,
+     "n": 523,
      "said": 85.2,
-     "happened": 89.7
+     "happened": 89.9
     },
     {
      "range": "90-101%",
-     "n": 595,
+     "n": 615,
      "said": 95.2,
      "happened": 94.8
     }

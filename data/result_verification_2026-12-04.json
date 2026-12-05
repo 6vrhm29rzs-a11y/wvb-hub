@@ -1,0 +1,456 @@
+{
+ "date": "2026-12-04",
+ "generated_utc": "2026-12-05T03:28:07Z",
+ "counts": {
+  "VERIFIED_BOTH": 7,
+  "CORROBORATED_ONE": 13
+ },
+ "matches": [
+  {
+   "gid": "6645186",
+   "date": "2026-12-04",
+   "canonical": "Eastern Ky. def. Baylor 3-2",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Eastern Ky.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://ekusports.com/services/schedule_txt.ashx?schedule=350",
+     "assertion": "Eastern Ky. W 3-2 vs (#21) Baylor",
+     "opponent_source": "(#21) Baylor",
+     "site_says": "Neutral"
+    },
+    "Baylor": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://baylorbears.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Baylor L 2-3 vs Eastern Kentucky",
+     "opponent_source": "Eastern Kentucky",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6645193",
+   "date": "2026-12-04",
+   "canonical": "Stanford def. Ga. Southern 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Stanford": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gostanford.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=31&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Stanford W 3-0 vs Georgia Southern",
+     "opponent_source": "Georgia Southern",
+     "site_says": "Neutral",
+     "surface": "wmt_api"
+    },
+    "Ga. Southern": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gseagles.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Ga. Southern L 0-3 vs Stanford",
+     "opponent_source": "Stanford",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6645174",
+   "date": "2026-12-04",
+   "canonical": "Yale def. Western Ky. 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Yale": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://yalebulldogs.com/services/schedule_txt.ashx?schedule=717",
+     "assertion": "Yale W 3-1 vs Western Kentucky University",
+     "opponent_source": "Western Kentucky University",
+     "site_says": "Neutral"
+    },
+    "Western Ky.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://wkusports.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Western Ky. L 1-3 vs Yale",
+     "opponent_source": "Yale",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6645177",
+   "date": "2026-12-04",
+   "canonical": "Illinois def. Colorado 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Illinois": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://fightingillini.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Illinois W 3-0 vs Colorado",
+     "opponent_source": "Colorado",
+     "site_says": "Neutral"
+    },
+    "Colorado": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://cubuffs.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "[7] Illinois"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645189",
+   "date": "2026-12-04",
+   "canonical": "Indiana def. Lipscomb 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Indiana": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://iuhoosiers.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Indiana W 3-1 vs Lipscomb",
+     "opponent_source": "Lipscomb",
+     "site_says": "Neutral"
+    },
+    "Lipscomb": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://lipscombsports.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "| (6) Indiana"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645197",
+   "date": "2026-12-04",
+   "canonical": "Minnesota def. Georgia 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Minnesota": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gophersports.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Minnesota W 3-0 vs Georgia",
+     "opponent_source": "Georgia",
+     "site_says": "Neutral"
+    },
+    "Georgia": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://georgiadogs.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "(5) Minnesota"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645170",
+   "date": "2026-12-04",
+   "canonical": "Texas def. Pepperdine 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Texas": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://texassports.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Texas W 3-0 vs Pepperdine",
+     "opponent_source": "Pepperdine",
+     "site_says": "Neutral"
+    },
+    "Pepperdine": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://pepperdinewaves.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "(5) Texas"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645192",
+   "date": "2026-12-04",
+   "canonical": "Florida def. Florida A&M 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Florida": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://floridagators.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Florida W 3-0 vs Florida A&M",
+     "opponent_source": "Florida A&M",
+     "site_says": "Home"
+    },
+    "Florida A&M": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://famuathletics.com/services/schedule_txt.ashx?schedule=214",
+     "assertion": "Florida A&M L 0-3 vs Florida",
+     "opponent_source": "Florida",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6645207",
+   "date": "2026-12-04",
+   "canonical": "Louisville def. Marquette 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Louisville": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gocards.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Louisville W 3-0 vs Marquette",
+     "opponent_source": "Marquette",
+     "site_says": "Home"
+    },
+    "Marquette": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://gomarquette.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "[1] No. 3 Louisville"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645208",
+   "date": "2026-12-04",
+   "canonical": "Kentucky def. Washington 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Kentucky": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://ukathletics.com/sports/wvball/schedule/",
+     "rows_on_date": []
+    },
+    "Washington": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gohuskies.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Washington L 0-3 vs Kentucky",
+     "opponent_source": "Kentucky",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6645215",
+   "date": "2026-12-04",
+   "canonical": "Pittsburgh def. Michigan St. 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Pittsburgh": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://pittsburghpanthers.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Pittsburgh W 3-0 vs Michigan State",
+     "opponent_source": "Michigan State",
+     "site_says": "Home"
+    },
+    "Michigan St.": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://msuspartans.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "(1) Pittsburgh"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645175",
+   "date": "2026-12-04",
+   "canonical": "Penn St. def. Fairfield 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Penn St.": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://gopsusports.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=31&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "rows_on_date": []
+    },
+    "Fairfield": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://fairfieldstags.com/services/schedule_txt.ashx?schedule=1530",
+     "assertion": "Fairfield L 1-3 vs Penn State",
+     "opponent_source": "Penn State",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6645196",
+   "date": "2026-12-04",
+   "canonical": "Kansas def. Tulsa 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Kansas": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://kuathletics.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Kansas W 3-1 vs Tulsa",
+     "opponent_source": "Tulsa",
+     "site_says": "Home"
+    },
+    "Tulsa": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://tulsahurricane.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Tulsa L 1-3 vs Kansas",
+     "opponent_source": "Kansas",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6645171",
+   "date": "2026-12-04",
+   "canonical": "TCU def. Towson 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "TCU": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gofrogs.com/sports/womens-volleyball/schedule/text",
+     "assertion": "TCU W 3-0 vs Towson",
+     "opponent_source": "Towson",
+     "site_says": "Home"
+    },
+    "Towson": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://towsontigers.com/services/schedule_txt.ashx?schedule=6584",
+     "rows_on_date": [
+      "Texas Christian University"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645188",
+   "date": "2026-12-04",
+   "canonical": "Vanderbilt def. Belmont 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Vanderbilt": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://vucommodores.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=5&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Vanderbilt W 3-0 vs Belmont",
+     "opponent_source": "Belmont",
+     "site_says": "Home",
+     "surface": "wmt_api"
+    },
+    "Belmont": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://belmontbruins.com/services/schedule_txt.ashx?schedule=251",
+     "assertion": "Belmont L 0-3 vs Vanderbilt",
+     "opponent_source": "Vanderbilt",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6645200",
+   "date": "2026-12-04",
+   "canonical": "Nebraska def. Miami (FL) 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Nebraska": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://huskers.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=16&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "rows_on_date": []
+    },
+    "Miami (FL)": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://miamihurricanes.com/sports/wvball/schedule",
+     "assertion": "Miami (FL) L 0-3 vs Nebraska",
+     "opponent_source": "Nebraska",
+     "site_says": null,
+     "surface": "modern_card"
+    }
+   }
+  },
+  {
+   "gid": "6645205",
+   "date": "2026-12-04",
+   "canonical": "Arizona St. def. UCLA 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Arizona St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://thesundevils.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=19&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Arizona St. W 3-0 vs UCLA",
+     "opponent_source": "UCLA",
+     "site_says": "Home",
+     "surface": "wmt_api"
+    },
+    "UCLA": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://uclabruins.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=21&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "UCLA L 0-3 vs Arizona State",
+     "opponent_source": "Arizona State",
+     "site_says": "Neutral",
+     "surface": "wmt_api"
+    }
+   }
+  },
+  {
+   "gid": "6645206",
+   "date": "2026-12-04",
+   "canonical": "Tennessee def. North Carolina 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Tennessee": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://utsports.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Tennessee W 3-1 vs North Carolina",
+     "opponent_source": "North Carolina",
+     "site_says": "Home"
+    },
+    "North Carolina": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://goheels.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "4-Seed Tennessee"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645187",
+   "date": "2026-12-04",
+   "canonical": "Purdue def. American 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Purdue": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://purduesports.com/sports/volleyball/schedule",
+     "assertion": "Purdue W 3-1 vs American",
+     "opponent_source": "American",
+     "site_says": null,
+     "surface": "modern_card"
+    },
+    "American": {
+     "state": "NOT_POSTED",
+     "url": "https://aueagles.com/services/schedule_txt.ashx?schedule=265",
+     "row": [
+      "Dec 4 (Fri)",
+      "7:00 PM",
+      "Away",
+      "Purdue",
+      "West Lafayette, Ind.",
+      "",
+      ""
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645176",
+   "date": "2026-12-04",
+   "canonical": "SMU def. UIW 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "SMU": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://smumustangs.com/sports/womens-volleyball/schedule/text",
+     "assertion": "SMU W 3-0 vs Incarnate Word",
+     "opponent_source": "Incarnate Word",
+     "site_says": "Home"
+    },
+    "UIW": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://uiwcardinals.com/services/schedule_txt.ashx?schedule=424",
+     "rows_on_date": [
+      "Southern Methodist University"
+     ]
+    }
+   }
+  }
+ ]
+}

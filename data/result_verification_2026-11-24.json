@@ -1,6 +1,291 @@
 {
  "date": "2026-11-24",
- "generated_utc": "2026-11-24T20:13:56Z",
- "counts": {},
- "matches": []
+ "generated_utc": "2026-11-25T03:33:49Z",
+ "counts": {
+  "CORROBORATED_ONE": 4,
+  "UNVERIFIED": 4,
+  "VERIFIED_BOTH": 4
+ },
+ "matches": [
+  {
+   "gid": "6628205",
+   "date": "2026-11-24",
+   "canonical": "Florida St. def. Clemson 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Florida St.": {
+     "state": "NOT_POSTED",
+     "url": "https://seminoles.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 24 (Tue)",
+      "2 p.m.",
+      "Away",
+      "Clemson",
+      "Clemson, SC",
+      "",
+      "-"
+     ]
+    },
+    "Clemson": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://clemsontigers.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=6&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Clemson L 0-3 vs Florida State",
+     "opponent_source": "Florida State",
+     "site_says": "Home",
+     "surface": "wmt_api"
+    }
+   }
+  },
+  {
+   "gid": "6679418",
+   "date": "2026-11-24",
+   "canonical": "Hawaii def. New Mexico 3-0",
+   "verdict": "UNVERIFIED",
+   "schools": {
+    "Hawaii": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://hawaiiathletics.com/services/schedule_txt.ashx?schedule=4497",
+     "rows_on_date": [
+      "New Mexico (Semifinals)"
+     ]
+    },
+    "New Mexico": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://golobos.com/sports/wvball/schedule",
+     "rows_on_date": [
+      "Nov 24 #1-Seed Hawai'i Las Vegas, Nev. neutral L Loss",
+      "Nov 24 #1-Seed Hawai'i Las Vegas, Nev. / Cox Pavilion L Loss 0-3"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6679574",
+   "date": "2026-11-24",
+   "canonical": "San Diego St. def. Oregon St. 3-1",
+   "verdict": "UNVERIFIED",
+   "schools": {
+    "San Diego St.": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://goaztecs.com/sports/volleyball/schedule",
+     "rows_on_date": []
+    },
+    "Oregon St.": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://osubeavers.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "[2] San Diego State"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6679341",
+   "date": "2026-11-24",
+   "canonical": "Nebraska def. Purdue 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Nebraska": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://huskers.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=16&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Nebraska W 3-1 vs Purdue",
+     "opponent_source": "Purdue",
+     "site_says": "Neutral",
+     "surface": "wmt_api"
+    },
+    "Purdue": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://purduesports.com/sports/volleyball/schedule",
+     "assertion": "Purdue L 1-3 vs Nebraska",
+     "opponent_source": "Nebraska",
+     "site_says": null,
+     "surface": "modern_card"
+    }
+   }
+  },
+  {
+   "gid": "6679381",
+   "date": "2026-11-24",
+   "canonical": "Northern Colo. def. Idaho St. 3-2",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Northern Colo.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://uncbears.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Northern Colo. W 3-2 vs Idaho State",
+     "opponent_source": "Idaho State",
+     "site_says": "Neutral"
+    },
+    "Idaho St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://www.isubengals.com/services/schedule_txt.ashx?schedule=352",
+     "assertion": "Idaho St. L 2-3 vs University of Northern Colorado",
+     "opponent_source": "University of Northern Colorado",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6679185",
+   "date": "2026-11-24",
+   "canonical": "Belmont def. UNI 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Belmont": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://belmontbruins.com/services/schedule_txt.ashx?schedule=251",
+     "assertion": "Belmont W 3-0 vs Northern Iowa",
+     "opponent_source": "Northern Iowa",
+     "site_says": "Away"
+    },
+    "UNI": {
+     "state": "NOT_POSTED",
+     "url": "https://unipanthers.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 24 (Tue)",
+      "6 p.m.",
+      "Home",
+      "Belmont",
+      "Cedar Falls, Iowa (McLeod Center)",
+      "MVC Tournament",
+      "-"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6679282",
+   "date": "2026-11-24",
+   "canonical": "Kentucky def. Georgia 3-0",
+   "verdict": "UNVERIFIED",
+   "schools": {
+    "Kentucky": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://ukathletics.com/sports/wvball/schedule/",
+     "rows_on_date": []
+    },
+    "Georgia": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://georgiadogs.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "(2) Kentucky"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6679419",
+   "date": "2026-11-24",
+   "canonical": "Grand Canyon def. UC Davis 3-0",
+   "verdict": "UNVERIFIED",
+   "schools": {
+    "Grand Canyon": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://gculopes.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "(3) UC Davis"
+     ]
+    },
+    "UC Davis": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://ucdavisaggies.com/services/schedule_txt.ashx?schedule=3547",
+     "rows_on_date": [
+      "GCU"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6679487",
+   "date": "2026-11-24",
+   "canonical": "Southeast Mo. St. def. Morehead St. 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Southeast Mo. St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://semoredhawks.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Southeast Mo. St. W 3-0 vs Morehead State",
+     "opponent_source": "Morehead State",
+     "site_says": "Neutral"
+    },
+    "Morehead St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://msueagles.com/services/schedule_txt.ashx?schedule=291",
+     "assertion": "Morehead St. L 0-3 vs Southeast Missouri State University",
+     "opponent_source": "Southeast Missouri State University",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6628272",
+   "date": "2026-11-24",
+   "canonical": "Pittsburgh def. Stanford 3-2",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Pittsburgh": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://pittsburghpanthers.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Pittsburgh W 3-2 vs Stanford",
+     "opponent_source": "Stanford",
+     "site_says": "Away"
+    },
+    "Stanford": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://gostanford.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=31&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "rows_on_date": []
+    }
+   }
+  },
+  {
+   "gid": "6679375",
+   "date": "2026-11-24",
+   "canonical": "South Dakota St. def. South Dakota 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "South Dakota St.": {
+     "state": "NOT_POSTED",
+     "url": "https://gojacks.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 24 (Tue)",
+      "6 p.m.",
+      "Home",
+      "#1 South Dakota",
+      "Brookings, S.D. (First Bank & Trust Arena)",
+      "Summit League Volleyball Tournament",
+      "-"
+     ]
+    },
+    "South Dakota": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://goyotes.com/services/schedule_txt.ashx?schedule=331",
+     "assertion": "South Dakota L 1-3 vs South Dakota State",
+     "opponent_source": "South Dakota State",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6679575",
+   "date": "2026-11-24",
+   "canonical": "Colorado St. def. Boise St. 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Colorado St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://csurams.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Colorado St. W 3-0 vs Boise State",
+     "opponent_source": "Boise State",
+     "site_says": "Home"
+    },
+    "Boise St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://broncosports.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Boise St. L 0-3 vs Colorado State",
+     "opponent_source": "Colorado State",
+     "site_says": "Away"
+    }
+   }
+  }
+ ]
 }

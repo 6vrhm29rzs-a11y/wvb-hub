@@ -67,6 +67,84 @@ def venue_key(loc) -> Optional[str]:
     return key or None
 
 
+def _split_key(k):
+    """'Name, City, ST' -> (name, city, state), all normalised for comparison.
+    The name may itself contain commas; city and state are always the last two."""
+    parts = [p.strip() for p in k.split(",")]
+    if len(parts) < 3:
+        return (" ".join(parts).lower(), "", "")
+    norm = lambda s: " ".join(s.lower().replace("’", "'").split())
+    return (norm(", ".join(parts[:-2])), norm(parts[-2]), norm(parts[-1]))
+
+
+def venue_aliases(hosts_by_key):
+    # type: (Dict[str, collections.Counter]) -> Dict[str, str]
+    """Map every venue key to ONE key per physical building.
+
+    ⚠ THE FEED SPELLS ONE ARENA SEVERAL WAYS, and the NCAA tournament uses its
+    own spelling. Measured 2026-12-04: four of the sixteen NCAA host sites read
+    as NEUTRAL for the host's own matches -- "O'Connell Center" vs "Stephen C.
+    O'Connell Center" (Florida), "Food City Center" vs "Thompson-Boling Arena at
+    Food City Center" (Tennessee), Rec Hall filed under "University Park" and
+    "State College" (Penn St.). Each spelling looked like a new building with
+    two different home teams, i.e. nobody's floor.
+
+    Two spellings are the same building only when the evidence is structural,
+    never on a fuzzy score:
+      * same city and state, and one name is a WHOLE-WORD SUFFIX of the other
+        ("... at Food City Center" ends with "Food City Center"); or
+      * identical name in the same state but a different city, AND the
+        building's dominant home team on one spelling is listed home on the
+        other -- a generic name ("Memorial Gymnasium") in two towns is two
+        buildings, and the shared host is what proves otherwise.
+    The canonical spelling is whichever is listed most often.
+    """
+    keys = list(hosts_by_key)
+    parent = dict((k, k) for k in keys)
+
+    def find(k):
+        while parent[k] != k:
+            parent[k] = parent[parent[k]]
+            k = parent[k]
+        return k
+
+    def top(k):
+        h = hosts_by_key.get(k)
+        return h.most_common(1)[0][0] if h else None
+
+    sp = dict((k, _split_key(k)) for k in keys)
+    by_state = collections.defaultdict(list)
+    for k in keys:
+        by_state[sp[k][2]].append(k)
+    for st, ks in by_state.items():
+        if not st:
+            continue
+        for i, a in enumerate(ks):
+            na, ca, _ = sp[a]
+            for b in ks[i + 1:]:
+                nb, cb, _ = sp[b]
+                same = False
+                if ca == cb and na and nb:
+                    short, long_ = (na, nb) if len(na) <= len(nb) else (nb, na)
+                    same = short == long_ or (len(short.split()) >= 2
+                                              and long_.endswith(" " + short))
+                elif na == nb and na:
+                    ta, tb = top(a), top(b)
+                    same = bool((ta and ta in hosts_by_key.get(b, {}))
+                                or (tb and tb in hosts_by_key.get(a, {})))
+                if same:
+                    parent[find(a)] = find(b)
+    groups = collections.defaultdict(list)
+    for k in keys:
+        groups[find(k)].append(k)
+    out = {}
+    for ks in groups.values():
+        canon = max(ks, key=lambda k: (sum(hosts_by_key[k].values()), k))
+        for k in ks:
+            out[k] = canon
+    return out
+
+
 def load_games() -> List[Dict]:
     if not os.path.exists(GAMES):
         return []
@@ -150,10 +228,25 @@ def build(school_sites=None):
                 if ET else (datetime.datetime.utcfromtimestamp(int(ep))
                             - datetime.timedelta(hours=4)).strftime("%Y-%m-%d"))
 
+    # 0. one key per physical building (see venue_aliases)
+    raw_hosts = collections.defaultdict(collections.Counter)
+    for g in games:
+        v = venue_key(g.get("location"))
+        if not v:
+            continue
+        for t in g.get("teams") or []:
+            if t.get("is_home"):
+                raw_hosts[v][str(t.get("team_id"))] += 1
+    alias = venue_aliases(raw_hosts)
+
+    def vkey(g):
+        v = venue_key(g.get("location"))
+        return alias.get(v, v) if v else None
+
     # 1. how often is each team listed at home in each venue?
     seen = collections.defaultdict(collections.Counter)
     for g in games:
-        v = venue_key(g.get("location"))
+        v = vkey(g)
         if not v:
             continue
         for t in g.get("teams") or []:
@@ -173,7 +266,7 @@ def build(school_sites=None):
     # matches stay home and everyone else's are neutral.
     venue_hosts = collections.defaultdict(collections.Counter)
     for g in games:
-        v = venue_key(g.get("location"))
+        v = vkey(g)
         if not v:
             continue
         for t in g.get("teams") or []:
@@ -189,19 +282,27 @@ def build(school_sites=None):
         # a genuine host plays there more than all visitors-listed-home combined
         venue_owner[v] = top if n > rest else None
 
+    # ⚠ A HOME VENUE MUST BE A BUILDING THE TEAM OWNS. The modal venue over
+    # every home LISTING made Fiserv Forum Wisconsin's home (two nominal-home
+    # listings at the opening event) and Toledo's arena Binghamton's (a road
+    # tournament) -- and from then on their real home matches, which mostly
+    # carry no venue until one does, read as "somewhere else", i.e. neutral.
+    # Measured 2026-12-04: 34 of 268 teams had someone else's building on
+    # record. Only venues where the team is the dominant host count now.
     home_venue, home_counts = {}, {}
     for tid, counter in seen.items():
-        total = sum(counter.values())
-        venue, n = counter.most_common(1)[0]
-        home_counts[tid] = total
-        if total >= MIN_HOME_GAMES:
-            home_venue[tid] = venue
+        home_counts[tid] = sum(counter.values())
+        owned = collections.Counter(dict((v, n) for v, n in counter.items()
+                                         if venue_owner.get(v) == tid))
+        if owned and sum(owned.values()) >= MIN_HOME_GAMES:
+            home_venue[tid] = owned.most_common(1)[0][0]
 
     # 2. classify each match
     rows = []
     tally = collections.Counter()
     for g in games:
-        v = venue_key(g.get("location"))
+        v_raw = venue_key(g.get("location"))
+        v = alias.get(v_raw, v_raw) if v_raw else None
         teams = g.get("teams") or []
         home = next((t for t in teams if t.get("is_home")), None)
         if not home:
@@ -214,7 +315,7 @@ def build(school_sites=None):
         gd = game_date.get(str(g.get("game_id")))
         declared_hit = None
         for e in declared:
-            if e["venue"] != v:
+            if e["venue"] not in (v, v_raw):
                 continue
             if e["start"] and e["end"] and gd and not (e["start"] <= gd <= e["end"]):
                 continue
@@ -232,10 +333,10 @@ def build(school_sites=None):
             verdict = "neutral"          # someone else's building
         elif known and v == known:
             verdict = "home"
+        elif multi and owner == hid:
+            verdict = "home"             # the dominant host, in its own building
         elif known:
             verdict = "neutral"
-        elif multi and owner == hid:
-            verdict = "home"
         else:
             verdict = "unknown"          # not enough played to know yet
         site_source = "feed"

@@ -168,6 +168,35 @@ def main():
     finally:
         SCHOOL = {}
 
+    # 2026-12-04: four NCAA host sites read NEUTRAL for the host's own match --
+    # the tournament spells the arena differently ("O'Connell Center" vs
+    # "Stephen C. O'Connell Center"), and a team whose road-event listings
+    # outnumbered its own gym's had someone else's building as its "home".
+    print("\n5. One building, several spellings; a home venue is one the team owns")
+    gs = [game("f%d" % i, "uf", "o%d" % i, "Stephen C. O'Connell Center", "Gainesville", "FL") for i in range(3)]
+    gs += [game("n1", "stan", "gaso", "O'Connell Center", "Gainesville", "FL"),
+           game("n2", "uf", "famu", "O'Connell Center", "Gainesville", "FL")]
+    sites = run(gs)
+    check("the host is home under the tournament's shorter spelling", sites["n2"], "home")
+    check("two visitors under that spelling are still neutral", sites["n1"], "neutral")
+    gs = [game("rh%d" % i, "psu", "o%d" % i, "Rec Hall", "State College", "PA") for i in range(3)]
+    gs += [game("rh9", "psu", "fair", "Rec Hall", "University Park", "PA"),
+           game("rh8", "wku", "yale", "Rec Hall", "University Park", "PA")]
+    sites = run(gs)
+    check("same name, same state, same host: one building", sites["rh9"], "home")
+    # negative control: a generic name in two towns with different hosts is two
+    # buildings -- merging them would leave neither host dominant
+    gs = [game("ma%d" % i, "vandy", "o%d" % i, "Memorial Gymnasium", "Nashville", "TN") for i in range(3)]
+    gs += [game("mb%d" % i, "other", "p%d" % i, "Memorial Gymnasium", "Knoxville", "TN") for i in range(3)]
+    sites = run(gs)
+    check("[NEG] a generic name in another town is NOT merged", (sites["ma0"], sites["mb0"]), ("home", "home"))
+    gs = [game("r%d" % i, "bing", "o%d" % i, "Road Arena") for i in range(3)]
+    gs += [game("t%d" % i, "tol", "q%d" % i, "Road Arena") for i in range(5)]
+    gs += [game("own%d" % i, "bing", "s%d" % i, "Own Gym") for i in range(3)]
+    sites = run(gs)
+    check("road-event listings do not become a team's home", sites["own0"], "home")
+    check("...and the road event stays neutral", sites["r0"], "neutral")
+
     print("\n5. The rating actually consumes it")
     # bakeoff reads its season at import time, and _site_factor looks for
     # venues_{SEASON}.json -- so this has to be imported in 2026's context or it

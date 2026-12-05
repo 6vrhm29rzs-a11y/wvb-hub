@@ -1,0 +1,519 @@
+{
+ "date": "2026-11-25",
+ "generated_utc": "2026-11-26T03:37:02Z",
+ "counts": {
+  "CORROBORATED_ONE": 10,
+  "VERIFIED_BOTH": 8,
+  "UNVERIFIED": 2
+ },
+ "matches": [
+  {
+   "gid": "6628047",
+   "date": "2026-11-25",
+   "canonical": "Cincinnati def. Texas Tech 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Cincinnati": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gobearcats.com/sports/womens-volleyball/schedule",
+     "assertion": "Cincinnati W 3-0 vs Texas Tech",
+     "opponent_source": "Texas Tech",
+     "site_says": null,
+     "surface": "modern_card"
+    },
+    "Texas Tech": {
+     "state": "NOT_POSTED",
+     "url": "https://texastech.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "11:00 a.m.",
+      "Away",
+      "Cincinnati",
+      "Cincinnati OH",
+      "",
+      "-"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6626907",
+   "date": "2026-11-25",
+   "canonical": "BYU def. UCF 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "BYU": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://BYUcougars.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=14&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "BYU W 3-1 vs UCF",
+     "opponent_source": "UCF",
+     "site_says": "Away",
+     "surface": "wmt_api"
+    },
+    "UCF": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://ucfknights.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=15&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "UCF L 1-3 vs BYU",
+     "opponent_source": "BYU",
+     "site_says": "Home",
+     "surface": "wmt_api"
+    }
+   }
+  },
+  {
+   "gid": "6625922",
+   "date": "2026-11-25",
+   "canonical": "Miami (FL) def. NC State 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Miami (FL)": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://miamihurricanes.com/sports/wvball/schedule",
+     "assertion": "Miami (FL) W 3-1 vs NC State",
+     "opponent_source": "NC State",
+     "site_says": "Home",
+     "surface": "modern_card"
+    },
+    "NC State": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://gopack.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "Miami"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6628441",
+   "date": "2026-11-25",
+   "canonical": "Virginia Tech def. Wake Forest 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Virginia Tech": {
+     "state": "NOT_POSTED",
+     "url": "https://hokiesports.com/sports/volleyball/schedule",
+     "row": [
+      "Nov 25",
+      "Watch",
+      "vs.",
+      "Wake Forest",
+      "Cassell Coliseum",
+      "Blacksburg,Va",
+      "home",
+      "1",
+      "PM EST",
+      "Watch",
+      "Live Stats",
+      "Opens in a new window",
+      "Match Notes (PDF)",
+      "Sat"
+     ]
+    },
+    "Wake Forest": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://godeacs.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Wake Forest L 1-3 vs Virginia Tech",
+     "opponent_source": "Virginia Tech",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6626313",
+   "date": "2026-11-25",
+   "canonical": "SMU def. Georgia Tech 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "SMU": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://smumustangs.com/sports/womens-volleyball/schedule/text",
+     "assertion": "SMU W 3-1 vs Georgia Tech",
+     "opponent_source": "Georgia Tech",
+     "site_says": "Home"
+    },
+    "Georgia Tech": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://ramblinwreck.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=17&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Georgia Tech L 1-3 vs SMU",
+     "opponent_source": "SMU",
+     "site_says": "Away",
+     "surface": "wmt_api"
+    }
+   }
+  },
+  {
+   "gid": "6625849",
+   "date": "2026-11-25",
+   "canonical": "Baylor def. West Virginia 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Baylor": {
+     "state": "NOT_POSTED",
+     "url": "https://baylorbears.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "1 p.m.",
+      "Away",
+      "West Virginia",
+      "Morgantown, W.Va.",
+      "",
+      "-"
+     ]
+    },
+    "West Virginia": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://wvusports.com/sports/womens-volleyball/schedule/text",
+     "assertion": "West Virginia L 0-3 vs Baylor",
+     "opponent_source": "Baylor",
+     "site_says": "Home"
+    }
+   }
+  },
+  {
+   "gid": "6628101",
+   "date": "2026-11-25",
+   "canonical": "Virginia def. Boston College 3-2",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Virginia": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://virginiasports.com/sports/wvball/schedule",
+     "assertion": "Virginia W 3-2 vs Boston College",
+     "opponent_source": "Boston College",
+     "site_says": "Home",
+     "surface": "modern_card"
+    },
+    "Boston College": {
+     "state": "NOT_POSTED",
+     "url": "https://bceagles.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "2:00 PM",
+      "Away",
+      "Virginia",
+      "Charlottesville, VA",
+      "",
+      "-"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6624593",
+   "date": "2026-11-25",
+   "canonical": "Pepperdine def. Portland 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Pepperdine": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://pepperdinewaves.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Pepperdine W 3-0 vs Portland",
+     "opponent_source": "Portland",
+     "site_says": "Home"
+    },
+    "Portland": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://portlandpilots.com/services/schedule_txt.ashx?schedule=1469",
+     "assertion": "Portland L 0-3 vs Pepperdine",
+     "opponent_source": "Pepperdine",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6626191",
+   "date": "2026-11-25",
+   "canonical": "Duke def. Syracuse 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Duke": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://goduke.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Duke W 3-0 vs Syracuse",
+     "opponent_source": "Syracuse",
+     "site_says": "Away"
+    },
+    "Syracuse": {
+     "state": "NOT_POSTED",
+     "url": "https://cuse.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "4 PM",
+      "Home",
+      "Duke",
+      "Syracuse, NY (Women's Building)",
+      "",
+      "-"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6626358",
+   "date": "2026-11-25",
+   "canonical": "California def. Notre Dame 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "California": {
+     "state": "NOT_POSTED",
+     "url": "https://calbears.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "1:00 p.m.",
+      "Home",
+      "Notre Dame",
+      "Berkeley, CA (Haas Pavilion)",
+      "",
+      "-"
+     ]
+    },
+    "Notre Dame": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://und.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=22&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Notre Dame L 0-3 vs Cal",
+     "opponent_source": "Cal",
+     "site_says": "Away",
+     "surface": "wmt_api"
+    }
+   }
+  },
+  {
+   "gid": "6625807",
+   "date": "2026-11-25",
+   "canonical": "LMU (CA) def. Seattle U 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "LMU (CA)": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://lmulions.com/services/schedule_txt.ashx?schedule=483",
+     "assertion": "LMU (CA) W 3-0 vs Seattle U",
+     "opponent_source": "Seattle U",
+     "site_says": "Home"
+    },
+    "Seattle U": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://goseattleu.com/sports/volleyball/schedule",
+     "assertion": "Seattle U L 0-3 vs LMU",
+     "opponent_source": "LMU",
+     "site_says": null,
+     "surface": "modern_card"
+    }
+   }
+  },
+  {
+   "gid": "6627044",
+   "date": "2026-11-25",
+   "canonical": "Louisville def. North Carolina 3-2",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Louisville": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gocards.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Louisville W 3-2 vs North Carolina",
+     "opponent_source": "North Carolina",
+     "site_says": "Away"
+    },
+    "North Carolina": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://goheels.com/sports/womens-volleyball/schedule/text",
+     "assertion": "North Carolina L 2-3 vs Louisville",
+     "opponent_source": "Louisville",
+     "site_says": "Home"
+    }
+   }
+  },
+  {
+   "gid": "6679417",
+   "date": "2026-11-25",
+   "canonical": "Hawaii def. Grand Canyon 3-0",
+   "verdict": "UNVERIFIED",
+   "schools": {
+    "Hawaii": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://hawaiiathletics.com/services/schedule_txt.ashx?schedule=4497",
+     "rows_on_date": [
+      "Grand Canyon (Championship)"
+     ]
+    },
+    "Grand Canyon": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://gculopes.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "(1) Hawai'i"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6626337",
+   "date": "2026-11-25",
+   "canonical": "Santa Clara def. Denver 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Santa Clara": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://santaclarabroncos.com/services/schedule_txt.ashx?schedule=364",
+     "assertion": "Santa Clara W 3-1 vs Denver",
+     "opponent_source": "Denver",
+     "site_says": "Home"
+    },
+    "Denver": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://denverpioneers.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Denver L 1-3 vs Santa Clara",
+     "opponent_source": "Santa Clara",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6679415",
+   "date": "2026-11-25",
+   "canonical": "UC San Diego def. UC Santa Barbara 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "UC San Diego": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://ucsdtritons.com/services/schedule_txt.ashx?schedule=460",
+     "assertion": "UC San Diego W 3-1 vs UC Santa Barbara",
+     "opponent_source": "UC Santa Barbara",
+     "site_says": "Neutral"
+    },
+    "UC Santa Barbara": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://ucsbgauchos.com/services/schedule_txt.ashx?schedule=409",
+     "assertion": "UC Santa Barbara L 1-3 vs UC San Diego",
+     "opponent_source": "UC San Diego",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6628344",
+   "date": "2026-11-25",
+   "canonical": "Iowa St. def. Houston 3-1",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Iowa St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://cyclones.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Iowa St. W 3-1 vs Houston",
+     "opponent_source": "Houston",
+     "site_says": "Home"
+    },
+    "Houston": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://uhcougars.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Houston L 1-3 vs Iowa State",
+     "opponent_source": "Iowa State",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6679340",
+   "date": "2026-11-25",
+   "canonical": "Nebraska def. Wisconsin 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Nebraska": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://huskers.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=16&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Nebraska W 3-0 vs Wisconsin",
+     "opponent_source": "Wisconsin",
+     "site_says": "Neutral",
+     "surface": "wmt_api"
+    },
+    "Wisconsin": {
+     "state": "NOT_POSTED",
+     "url": "https://uwbadgers.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "7 PM",
+      "Neutral",
+      "#1 No.1 Nebraska",
+      "Fishers, Ind.",
+      "2026 Big Ten Volleyball Tournament",
+      "-"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6679380",
+   "date": "2026-11-25",
+   "canonical": "Utah Tech def. Northern Colo. 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Utah Tech": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://utahtechtrailblazers.com/services/schedule_txt.ashx?schedule=1390",
+     "rows_on_date": [
+      "Seed Northern Colorado"
+     ]
+    },
+    "Northern Colo.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://uncbears.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Northern Colo. L 0-3 vs Utah Tech",
+     "opponent_source": "Utah Tech",
+     "site_says": "Neutral"
+    }
+   }
+  },
+  {
+   "gid": "6640208",
+   "date": "2026-11-25",
+   "canonical": "San Diego def. San Francisco 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "San Diego": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://usdtoreros.com/services/schedule_txt.ashx?schedule=2440",
+     "assertion": "San Diego W 3-1 vs San Francisco",
+     "opponent_source": "San Francisco",
+     "site_says": "Away"
+    },
+    "San Francisco": {
+     "state": "NOT_POSTED",
+     "url": "https://usfdons.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "5:00 p.m.",
+      "Home",
+      "San Diego",
+      "San Francisco, Calif.  (War Memorial at The Sobrato Center)",
+      "",
+      "-"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6679576",
+   "date": "2026-11-25",
+   "canonical": "Colorado St. def. San Diego St. 3-2",
+   "verdict": "UNVERIFIED",
+   "schools": {
+    "Colorado St.": {
+     "state": "NOT_POSTED",
+     "url": "https://csurams.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Nov 25 (Wed)",
+      "6:00 PM",
+      "Home",
+      "San Diego State",
+      "Fort Collins, CO (Moby Arena)",
+      "Pac-12 Tournament",
+      "-"
+     ]
+    },
+    "San Diego St.": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://goaztecs.com/sports/volleyball/schedule",
+     "rows_on_date": []
+    }
+   }
+  }
+ ]
+}

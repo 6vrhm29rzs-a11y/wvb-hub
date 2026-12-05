@@ -1,6 +1,6 @@
 {
  "meta": {
-  "tracker_retrieved_utc": "2026-11-23T00:11:21Z",
+  "tracker_retrieved_utc": "2026-11-30T13:34:23Z",
   "source": "https://www.ncaa.com/news/volleyball-women/article/2026-11-21/tracking-all-32-automatic-qualifiers-2026-womens-volleyball-tournament"
  },
  "leagues": {
@@ -413,9 +413,12 @@
      "epoch": 1795464000,
      "a": "Northern Colo.",
      "b": "Portland St.",
-     "winner": null,
-     "state": "I",
-     "sets": null,
+     "winner": "Northern Colo.",
+     "state": "F",
+     "sets": [
+      3,
+      2
+     ],
      "round": 0
     },
     {
@@ -438,24 +441,64 @@
      "epoch": 1795485600,
      "a": "Northern Ariz.",
      "b": "Weber St.",
-     "winner": null,
-     "state": "I",
-     "sets": null,
+     "winner": "Weber St.",
+     "state": "F",
+     "sets": [
+      2,
+      3
+     ],
      "round": 0
+    },
+    {
+     "game_id": "6679381",
+     "date": "2026-11-24",
+     "epoch": 1795561200,
+     "a": "Northern Colo.",
+     "b": "Idaho St.",
+     "winner": "Northern Colo.",
+     "state": "F",
+     "sets": [
+      3,
+      2
+     ],
+     "round": 1
+    },
+    {
+     "game_id": "6679382",
+     "date": "2026-11-24",
+     "epoch": 1795572000,
+     "a": "Utah Tech",
+     "b": "Weber St.",
+     "winner": "Utah Tech",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
+     "round": 1
+    },
+    {
+     "game_id": "6679380",
+     "date": "2026-11-25",
+     "epoch": 1795654800,
+     "a": "Utah Tech",
+     "b": "Northern Colo.",
+     "winner": "Utah Tech",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
+     "round": 2
     }
    ],
    "alive": [
-    "Idaho St.",
-    "Northern Ariz.",
-    "Northern Colo.",
-    "Portland St.",
-    "Utah Tech",
-    "Weber St."
+    "Utah Tech"
    ],
-   "champion": null,
+   "champion": "Utah Tech",
    "field": 8,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Utah Tech",
    "schedule": "Quarterfinals: Nov. 23 Semifinals: Nov. 24 Final: Nov. 25",
    "location": "Flagstaff, AZ"
   },
@@ -702,45 +745,135 @@
      "game_id": "6679341",
      "date": "2026-11-24",
      "epoch": 1795561200,
-     "a": "Purdue",
-     "b": "Nebraska",
-     "winner": null,
-     "state": "P",
-     "sets": null,
+     "a": "Nebraska",
+     "b": "Purdue",
+     "winner": "Nebraska",
+     "state": "F",
+     "sets": [
+      3,
+      1
+     ],
      "round": 3
     },
     {
      "game_id": "6679342",
      "date": "2026-11-24",
      "epoch": 1795568400,
-     "a": "Wisconsin",
-     "b": "Penn St.",
-     "winner": null,
-     "state": "P",
-     "sets": null,
+     "a": "Penn St.",
+     "b": "Wisconsin",
+     "winner": "Wisconsin",
+     "state": "F",
+     "sets": [
+      1,
+      3
+     ],
      "round": 3
+    },
+    {
+     "game_id": "6679340",
+     "date": "2026-11-25",
+     "epoch": 1795654800,
+     "a": "Nebraska",
+     "b": "Wisconsin",
+     "winner": "Nebraska",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
+     "round": 4
     }
    ],
    "alive": [
-    "Nebraska",
-    "Penn St.",
-    "Purdue",
-    "Wisconsin"
+    "Nebraska"
    ],
-   "champion": null,
+   "champion": "Nebraska",
    "field": 15,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Nebraska",
    "schedule": "First round: Nov. 20 Second round: Nov. 21 Quarterfinals: Nov. 22 Semifinals: Nov. 24 Final: Nov. 25",
    "location": "Fishers, IN"
   },
   "Big West": {
-   "matches": [],
-   "alive": [],
-   "champion": null,
+   "matches": [
+    {
+     "game_id": "6679415",
+     "date": "2026-11-25",
+     "epoch": 1795647600,
+     "a": "UC Santa Barbara",
+     "b": "UC San Diego",
+     "winner": "UC San Diego",
+     "state": "F",
+     "sets": [
+      1,
+      3
+     ],
+     "round": 0
+    },
+    {
+     "game_id": "6679416",
+     "date": "2026-11-25",
+     "epoch": 1795658400,
+     "a": "CSU Bakersfield",
+     "b": "Sacramento St.",
+     "winner": "Sacramento St.",
+     "state": "F",
+     "sets": [
+      0,
+      3
+     ],
+     "round": 0
+    },
+    {
+     "game_id": "6679413",
+     "date": "2026-11-27",
+     "epoch": 1795820400,
+     "a": "Long Beach St.",
+     "b": "UC San Diego",
+     "winner": "Long Beach St.",
+     "state": "F",
+     "sets": [
+      3,
+      1
+     ],
+     "round": 1
+    },
+    {
+     "game_id": "6679414",
+     "date": "2026-11-27",
+     "epoch": 1795831200,
+     "a": "Cal Poly",
+     "b": "Sacramento St.",
+     "winner": "Cal Poly",
+     "state": "F",
+     "sets": [
+      3,
+      1
+     ],
+     "round": 1
+    },
+    {
+     "game_id": "6679403",
+     "date": "2026-11-28",
+     "epoch": 1795914000,
+     "a": "Cal Poly",
+     "b": "Long Beach St.",
+     "winner": "Cal Poly",
+     "state": "F",
+     "sets": [
+      3,
+      1
+     ],
+     "round": 2
+    }
+   ],
+   "alive": [
+    "Cal Poly"
+   ],
+   "champion": "Cal Poly",
    "field": 6,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Cal Poly",
    "schedule": "First round: Nov. 25 Semifinals: Nov. 27 Final: Nov. 28",
    "location": "San Luis Obispo, CA"
   },
@@ -1443,22 +1576,24 @@
      "game_id": "6679185",
      "date": "2026-11-24",
      "epoch": 1795564800,
-     "a": "Belmont",
-     "b": "UNI",
-     "winner": null,
-     "state": "P",
-     "sets": null,
+     "a": "UNI",
+     "b": "Belmont",
+     "winner": "Belmont",
+     "state": "F",
+     "sets": [
+      0,
+      3
+     ],
      "round": 2
     }
    ],
    "alive": [
-    "Belmont",
-    "UNI"
+    "Belmont"
    ],
-   "champion": null,
+   "champion": "Belmont",
    "field": 6,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Belmont",
    "schedule": "Quarterfinals: Nov. 18-19 Semifinals: Nov. 21 Final: Nov. 24",
    "location": "Each round hosted by higher seed"
   },
@@ -1468,35 +1603,52 @@
      "game_id": "6679418",
      "date": "2026-11-24",
      "epoch": 1795554000,
-     "a": "New Mexico",
-     "b": "Hawaii",
-     "winner": null,
-     "state": "P",
-     "sets": null,
+     "a": "Hawaii",
+     "b": "New Mexico",
+     "winner": "Hawaii",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
      "round": 0
     },
     {
      "game_id": "6679419",
      "date": "2026-11-24",
      "epoch": 1795564800,
-     "a": "UC Davis",
-     "b": "Grand Canyon",
-     "winner": null,
-     "state": "P",
-     "sets": null,
+     "a": "Grand Canyon",
+     "b": "UC Davis",
+     "winner": "Grand Canyon",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
      "round": 0
+    },
+    {
+     "game_id": "6679417",
+     "date": "2026-11-25",
+     "epoch": 1795644000,
+     "a": "Hawaii",
+     "b": "Grand Canyon",
+     "winner": "Hawaii",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
+     "round": 1
     }
    ],
    "alive": [
-    "Grand Canyon",
-    "Hawaii",
-    "New Mexico",
-    "UC Davis"
+    "Hawaii"
    ],
-   "champion": null,
+   "champion": "Hawaii",
    "field": 4,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Hawaii",
    "schedule": "Semifinals: Nov. 24 Final: Nov. 25",
    "location": "Las Vegas, NV"
   },
@@ -1640,26 +1792,84 @@
       3
      ],
      "round": 1
+    },
+    {
+     "game_id": "6679487",
+     "date": "2026-11-24",
+     "epoch": 1795564800,
+     "a": "Southeast Mo. St.",
+     "b": "Morehead St.",
+     "winner": "Southeast Mo. St.",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
+     "round": 2
     }
    ],
    "alive": [
-    "Morehead St.",
     "Southeast Mo. St."
    ],
-   "champion": null,
+   "champion": "Southeast Mo. St.",
    "field": 8,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Southeast Missouri State",
    "schedule": "First round: Nov. 22 Semifinals: Nov. 23 Final: Nov. 24",
    "location": "St. Charles, MO"
   },
   "Pac-12": {
-   "matches": [],
-   "alive": [],
-   "champion": null,
+   "matches": [
+    {
+     "game_id": "6679574",
+     "date": "2026-11-24",
+     "epoch": 1795557600,
+     "a": "San Diego St.",
+     "b": "Oregon St.",
+     "winner": "San Diego St.",
+     "state": "F",
+     "sets": [
+      3,
+      1
+     ],
+     "round": 0
+    },
+    {
+     "game_id": "6679575",
+     "date": "2026-11-24",
+     "epoch": 1795568400,
+     "a": "Colorado St.",
+     "b": "Boise St.",
+     "winner": "Colorado St.",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
+     "round": 0
+    },
+    {
+     "game_id": "6679576",
+     "date": "2026-11-25",
+     "epoch": 1795654800,
+     "a": "Colorado St.",
+     "b": "San Diego St.",
+     "winner": "Colorado St.",
+     "state": "F",
+     "sets": [
+      3,
+      2
+     ],
+     "round": 1
+    }
+   ],
+   "alive": [
+    "Colorado St."
+   ],
+   "champion": "Colorado St.",
    "field": 4,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Colorado State",
    "schedule": "Week of Nov. 23",
    "location": "Best first-half win percentage"
   },
@@ -1936,21 +2146,36 @@
      "epoch": 1795483800,
      "a": "Kentucky",
      "b": "Vanderbilt",
-     "winner": null,
-     "state": "I",
-     "sets": null,
+     "winner": "Kentucky",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
      "round": 3
+    },
+    {
+     "game_id": "6679282",
+     "date": "2026-11-24",
+     "epoch": 1795564800,
+     "a": "Kentucky",
+     "b": "Georgia",
+     "winner": "Kentucky",
+     "state": "F",
+     "sets": [
+      3,
+      0
+     ],
+     "round": 4
     }
    ],
    "alive": [
-    "Georgia",
-    "Kentucky",
-    "Vanderbilt"
+    "Kentucky"
    ],
-   "champion": null,
+   "champion": "Kentucky",
    "field": 16,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "Kentucky",
    "schedule": "First round: Nov. 20 Second round: Nov. 21 Quarterfinals: Nov. 22 Semifinals: Nov. 23 Final: Nov. 24",
    "location": "Savannah, GA"
   },
@@ -2377,22 +2602,24 @@
      "game_id": "6679375",
      "date": "2026-11-24",
      "epoch": 1795564800,
-     "a": "South Dakota St.",
-     "b": "South Dakota",
-     "winner": null,
-     "state": "P",
-     "sets": null,
+     "a": "South Dakota",
+     "b": "South Dakota St.",
+     "winner": "South Dakota St.",
+     "state": "F",
+     "sets": [
+      1,
+      3
+     ],
      "round": 2
     }
    ],
    "alive": [
-    "South Dakota",
     "South Dakota St."
    ],
-   "champion": null,
+   "champion": "South Dakota St.",
    "field": 6,
    "awaiting_feed": false,
-   "ncaa_winner": null,
+   "ncaa_winner": "South Dakota State",
    "schedule": "First round: Nov. 22 Semifinals: Nov. 23 Final: Nov. 24",
    "location": "Brookings, S.D."
   },

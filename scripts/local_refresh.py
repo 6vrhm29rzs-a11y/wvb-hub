@@ -103,6 +103,8 @@ REBUILD = [
     # ⚠ LOCAL-ONLY (2026-11-22): bind real conference-tournament matches before anything projects them.
     # Not HARD: a failure keeps the last ledger and observed file.
     ({}, ["scripts/ingest_conf_tournaments.py"]),
+    # the official NCAA bracket (2026-12-04); season-pinned, so a miss is refetched next cycle. Not HARD.
+    ({}, ["scripts/crawl_bracket.py"]),
     # ⚠ LOCAL-ONLY, PRIVATE (Cody, 2026-09-27): refreeze the season-only POWER
     # comparison candidate at Current POWER's exact cut-off. Not HARD: a
     # failure leaves the previous frozen file, whose own cut-off the page shows.

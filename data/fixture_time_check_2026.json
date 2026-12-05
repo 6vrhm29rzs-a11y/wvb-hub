@@ -1,137 +1,27 @@
 {
  "season": 2026,
- "generated_utc": "2026-11-24T02:54:43Z",
+ "generated_utc": "2026-12-05T04:09:21Z",
  "window_days": 4,
- "fixtures_checked": 34,
- "schools_answered": 40,
- "timestamps_unresolved": 330,
- "timestamps_unresolved_sample": [
-  {
-   "school": "Weber St.",
-   "datetime": "2026-08-15 3:00 p.m.",
-   "opp": "Utah (Exhibition)",
-   "why": "naive_time_zone_unknown"
-  },
-  {
-   "school": "Weber St.",
-   "datetime": "2026-08-21 6:00 p.m.",
-   "opp": "Westminster (Exhibition)",
-   "why": "naive_time_zone_unknown"
-  },
-  {
-   "school": "Weber St.",
-   "datetime": "2026-08-24 6:00 PM",
-   "opp": "Purple and White Scrimmage",
-   "why": "naive_time_zone_unknown"
-  },
-  {
-   "school": "Weber St.",
-   "datetime": "2026-08-28 6:00 p.m.",
-   "opp": "San Francisco",
-   "why": "naive_time_zone_unknown"
-  },
-  {
-   "school": "Weber St.",
-   "datetime": "2026-08-29 1:30 p.m.",
-   "opp": "San Jose State",
-   "why": "naive_time_zone_unknown"
-  }
- ],
+ "fixtures_checked": 1,
+ "schools_answered": 2,
+ "timestamps_unresolved": 0,
+ "timestamps_unresolved_sample": [],
  "tolerance_minutes": 15,
  "what_this_is": "Fixtures where the feed's start time and the school's own published start time differ by more than the tolerance.",
  "what_this_is_not": "Not a correction. The hand-curated fixture ledger is the only thing that overrides a displayed time, and it needs a citation.",
  "lookback_hours": 12,
  "sources": {
-  "wmt_api": 13,
-  "schedule_text": 27
+  "wmt_api": 2,
+  "schedule_text": 0
  },
  "status_counts": {
-  "agree": 24,
-  "disagree": 6,
-  "no_match": 3,
-  "fetch_failed": 1,
+  "agree": 1,
+  "disagree": 0,
+  "no_match": 0,
+  "fetch_failed": 0,
   "no_reader": 0
  },
  "unknown_is_not_agreement": "no_match / fetch_failed / no_reader fixtures were NOT checked.",
- "n": 6,
- "disagreements": [
-  {
-   "gid": "6625756",
-   "home": "Arizona St.",
-   "away": "Kansas",
-   "school_asked": "Arizona St.",
-   "feed_epoch": 1795762800,
-   "school_epoch": 1795831200.0,
-   "minutes_apart": 1140,
-   "school_url": "https://thesundevils.com/schedule",
-   "school_source": "wmt_api",
-   "school_published": null,
-   "claim": "the NCAA feed and this school's own schedule disagree about when this match starts; neither is corrected here"
-  },
-  {
-   "gid": "6626907",
-   "home": "UCF",
-   "away": "BYU",
-   "school_asked": "BYU",
-   "feed_epoch": 1795582800,
-   "school_epoch": 1795631400.0,
-   "minutes_apart": 810,
-   "school_url": "https://BYUcougars.com/schedule",
-   "school_source": "wmt_api",
-   "school_published": null,
-   "claim": "the NCAA feed and this school's own schedule disagree about when this match starts; neither is corrected here"
-  },
-  {
-   "gid": "6628272",
-   "home": "Stanford",
-   "away": "Pittsburgh",
-   "school_asked": "Stanford",
-   "feed_epoch": 1795575600,
-   "school_epoch": 1795564800.0,
-   "minutes_apart": -180,
-   "school_url": "https://gostanford.com/schedule",
-   "school_source": "wmt_api",
-   "school_published": null,
-   "claim": "the NCAA feed and this school's own schedule disagree about when this match starts; neither is corrected here"
-  },
-  {
-   "gid": "6626358",
-   "home": "California",
-   "away": "Notre Dame",
-   "school_asked": "California",
-   "feed_epoch": 1795629600,
-   "school_epoch": 1795640400.0,
-   "minutes_apart": 180,
-   "school_url": "https://calbears.com/sports/womens-volleyball/schedule/text",
-   "school_source": "schedule_text",
-   "school_published": "1:00 p.m.",
-   "claim": "the NCAA feed and this school's own schedule disagree about when this match starts; neither is corrected here"
-  },
-  {
-   "gid": "6627044",
-   "home": "North Carolina",
-   "away": "Louisville",
-   "school_asked": "North Carolina",
-   "feed_epoch": 1795633200,
-   "school_epoch": 1795640400.0,
-   "minutes_apart": 120,
-   "school_url": "https://goheels.com/sports/womens-volleyball/schedule/text",
-   "school_source": "schedule_text",
-   "school_published": "4:00 PM",
-   "claim": "the NCAA feed and this school's own schedule disagree about when this match starts; neither is corrected here"
-  },
-  {
-   "gid": "6625849",
-   "home": "West Virginia",
-   "away": "Baylor",
-   "school_asked": "West Virginia",
-   "feed_epoch": 1795636800,
-   "school_epoch": 1795633200.0,
-   "minutes_apart": -60,
-   "school_url": "https://wvusports.com/sports/womens-volleyball/schedule/text",
-   "school_source": "schedule_text",
-   "school_published": "2 p.m.",
-   "claim": "the NCAA feed and this school's own schedule disagree about when this match starts; neither is corrected here"
-  }
- ]
+ "n": 0,
+ "disagreements": []
 }

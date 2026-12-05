@@ -2,189 +2,27 @@
  "meta": {
   "season": 2026,
   "source_tier": "DERIVED",
-  "results_through_epoch": 1795478400,
+  "results_through_epoch": 1796436000,
   "model": "rally model from simulate_2025.py -- one pooled per-rally probability, best-of-5 distribution derived analytically",
   "calibration": "rally model: Brier 0.1289 over 5,014 2025 matches when fed the TRUE margin -- a property of the rally model, NOT this forecast's accuracy",
   "strength_source": "the Rankings blend (preseason projection + 2026 results, w=n/(n+10.0)) x 3.05 pts/set per unit, scale fitted on 2025 (historical overlapping-checkpoint calibration Brier 0.17184 vs 0.18713 for last-season-only -- NOT a clean held-out estimate)",
   "strength_basis": "blend",
-  "home_advantage_points_per_set": 0.3283,
+  "home_advantage_points_per_set": 0.3253,
   "home_advantage_applied": "except on floors venues.py calls neutral",
-  "fixtures": 58,
-  "skipped_no_rating": 4
+  "fixtures": 30,
+  "skipped_no_rating": 0
  },
  "games": [
   {
-   "game_id": "6628613",
-   "date": "2026-11-23",
-   "time": "10:00 PM ET",
-   "start_epoch": 1795489200,
-   "away": "San Diego",
-   "home": "Santa Clara",
-   "home_win": 0.1391,
-   "away_win": 0.8609,
-   "home_margin_per_set": -3.66,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 28
-   },
-   "home_dist": {
-    "3-0": 0.0202,
-    "3-1": 0.0441,
-    "3-2": 0.0748
-   },
-   "away_dist": {
-    "3-0": 0.3854,
-    "3-1": 0.3148,
-    "3-2": 0.1607
-   }
-  },
-  {
-   "game_id": "6679383",
-   "date": "2026-11-23",
-   "time": "12:00 PM ET",
-   "start_epoch": 1795453200,
-   "away": "Montana St.",
-   "home": "Idaho St.",
-   "home_win": 0.6936,
-   "away_win": 0.3064,
-   "home_margin_per_set": 1.707,
-   "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 30,
-    "home": 31
-   },
-   "home_dist": {
-    "3-0": 0.2282,
-    "3-1": 0.2663,
-    "3-2": 0.1991
-   },
-   "away_dist": {
-    "3-0": 0.0588,
-    "3-1": 0.1078,
-    "3-2": 0.1398
-   }
-  },
-  {
-   "game_id": "6679384",
-   "date": "2026-11-23",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795464000,
-   "away": "Portland St.",
-   "home": "Northern Colo.",
-   "home_win": 0.8068,
-   "away_win": 0.1932,
-   "home_margin_per_set": 2.923,
-   "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.3224,
-    "3-1": 0.304,
-    "3-2": 0.1804
-   },
-   "away_dist": {
-    "3-0": 0.0311,
-    "3-1": 0.0639,
-    "3-2": 0.0982
-   }
-  },
-  {
-   "game_id": "6679376",
-   "date": "2026-11-23",
-   "time": "4:00 PM ET",
-   "start_epoch": 1795467600,
-   "away": "North Dakota St.",
-   "home": "South Dakota",
-   "home_win": 0.7772,
-   "away_win": 0.2228,
-   "home_margin_per_set": 2.574,
-   "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.2939,
-    "3-1": 0.2955,
-    "3-2": 0.1878
-   },
-   "away_dist": {
-    "3-0": 0.0376,
-    "3-1": 0.0751,
-    "3-2": 0.1101
-   }
-  },
-  {
-   "game_id": "6679488",
-   "date": "2026-11-23",
-   "time": "4:00 PM ET",
-   "start_epoch": 1795467600,
-   "away": "Eastern Ill.",
-   "home": "Southeast Mo. St.",
-   "home_win": 0.8621,
-   "away_win": 0.1379,
-   "home_margin_per_set": 3.678,
-   "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 31
-   },
-   "home_dist": {
-    "3-0": 0.3869,
-    "3-1": 0.3149,
-    "3-2": 0.1602
-   },
-   "away_dist": {
-    "3-0": 0.02,
-    "3-1": 0.0437,
-    "3-2": 0.0743
-   }
-  },
-  {
-   "game_id": "6679283",
-   "date": "2026-11-23",
-   "time": "6:00 PM ET",
-   "start_epoch": 1795474800,
-   "away": "Georgia",
-   "home": "Tennessee",
-   "home_win": 0.8313,
-   "away_win": 0.1687,
-   "home_margin_per_set": 3.238,
-   "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 28
-   },
-   "home_dist": {
-    "3-0": 0.3489,
-    "3-1": 0.3098,
-    "3-2": 0.1726
-   },
-   "away_dist": {
-    "3-0": 0.0259,
-    "3-1": 0.0548,
-    "3-2": 0.0879
-   }
-  },
-  {
-   "game_id": "6679385",
-   "date": "2026-11-23",
-   "time": "6:00 PM ET",
-   "start_epoch": 1795474800,
-   "away": "Eastern Wash.",
-   "home": "Utah Tech",
-   "home_win": 0.9731,
-   "away_win": 0.0269,
-   "home_margin_per_set": 6.518,
+   "game_id": "6645186",
+   "date": "2026-12-04",
+   "time": "4:30 PM ET",
+   "start_epoch": 1796419800,
+   "away": "Eastern Ky.",
+   "home": "Baylor",
+   "home_win": 0.7188,
+   "away_win": 0.2812,
+   "home_margin_per_set": 1.954,
    "neutral": true,
    "event": null,
    "played_2026": {
@@ -192,1322 +30,701 @@
     "home": 29
    },
    "home_dist": {
-    "3-0": 0.6373,
-    "3-1": 0.2666,
-    "3-2": 0.0693
+    "3-0": 0.2461,
+    "3-1": 0.2756,
+    "3-2": 0.197
    },
    "away_dist": {
-    "3-0": 0.0027,
-    "3-1": 0.007,
-    "3-2": 0.0171
+    "3-0": 0.052,
+    "3-1": 0.0978,
+    "3-2": 0.1314
    }
   },
   {
-   "game_id": "6679377",
-   "date": "2026-11-23",
-   "time": "7:00 PM ET",
-   "start_epoch": 1795478400,
-   "away": "St. Thomas (MN)",
-   "home": "South Dakota St.",
-   "home_win": 0.6051,
-   "away_win": 0.3949,
-   "home_margin_per_set": 0.899,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 25,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.1748,
-    "3-1": 0.2312,
-    "3-2": 0.1992
-   },
-   "away_dist": {
-    "3-0": 0.0857,
-    "3-1": 0.1438,
-    "3-2": 0.1654
-   }
-  },
-  {
-   "game_id": "6679489",
-   "date": "2026-11-23",
-   "time": "7:00 PM ET",
-   "start_epoch": 1795478400,
-   "away": "Morehead St.",
-   "home": "Lindenwood",
-   "home_win": 0.8216,
-   "away_win": 0.1784,
-   "home_margin_per_set": 3.11,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 30
-   },
-   "home_dist": {
-    "3-0": 0.338,
-    "3-1": 0.3077,
-    "3-2": 0.1759
-   },
-   "away_dist": {
-    "3-0": 0.0279,
-    "3-1": 0.0584,
-    "3-2": 0.0921
-   }
-  },
-  {
-   "game_id": "6679284",
-   "date": "2026-11-23",
-   "time": "8:30 PM ET",
-   "start_epoch": 1795483800,
-   "away": "Vanderbilt",
-   "home": "Kentucky",
-   "home_win": 0.8218,
-   "away_win": 0.1782,
-   "home_margin_per_set": 3.112,
-   "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 25,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.3382,
-    "3-1": 0.3077,
-    "3-2": 0.1759
-   },
-   "away_dist": {
-    "3-0": 0.0279,
-    "3-1": 0.0583,
-    "3-2": 0.092
-   }
-  },
-  {
-   "game_id": "6626335",
-   "date": "2026-11-23",
-   "time": "9:00 PM ET",
-   "start_epoch": 1795485600,
-   "away": "Denver",
-   "home": "San Francisco",
-   "home_win": 0.4276,
-   "away_win": 0.5724,
-   "home_margin_per_set": -0.616,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.097,
-    "3-1": 0.1573,
-    "3-2": 0.1733
-   },
-   "away_dist": {
-    "3-0": 0.1579,
-    "3-1": 0.2177,
-    "3-2": 0.1968
-   }
-  },
-  {
-   "game_id": "6679386",
-   "date": "2026-11-23",
-   "time": "9:00 PM ET",
-   "start_epoch": 1795485600,
-   "away": "Weber St.",
-   "home": "Northern Ariz.",
-   "home_win": 0.6104,
-   "away_win": 0.3896,
-   "home_margin_per_set": 0.946,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 30
-   },
-   "home_dist": {
-    "3-0": 0.1776,
-    "3-1": 0.2333,
-    "3-2": 0.1995
-   },
-   "away_dist": {
-    "3-0": 0.0839,
-    "3-1": 0.1416,
-    "3-2": 0.164
-   }
-  },
-  {
-   "game_id": "6628205",
-   "date": "2026-11-24",
-   "time": "2:00 PM ET",
-   "start_epoch": 1795546800,
-   "away": "Florida St.",
-   "home": "Clemson",
-   "home_win": 0.197,
-   "away_win": 0.803,
-   "home_margin_per_set": -2.877,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 30
-   },
-   "home_dist": {
-    "3-0": 0.0319,
-    "3-1": 0.0653,
-    "3-2": 0.0998
-   },
-   "away_dist": {
-    "3-0": 0.3185,
-    "3-1": 0.303,
-    "3-2": 0.1815
-   }
-  },
-  {
-   "game_id": "6679418",
-   "date": "2026-11-24",
-   "time": "4:00 PM ET",
-   "start_epoch": 1795554000,
-   "away": "New Mexico",
-   "home": "Hawaii",
-   "home_win": 0.9173,
-   "away_win": 0.0827,
-   "home_margin_per_set": 4.683,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.4766,
-    "3-1": 0.313,
-    "3-2": 0.1277
-   },
-   "away_dist": {
-    "3-0": 0.0105,
-    "3-1": 0.0246,
-    "3-2": 0.0477
-   }
-  },
-  {
-   "game_id": "6679341",
-   "date": "2026-11-24",
-   "time": "6:00 PM ET",
-   "start_epoch": 1795561200,
-   "away": "Purdue",
-   "home": "Nebraska",
-   "home_win": 0.9424,
-   "away_win": 0.0576,
-   "home_margin_per_set": 5.319,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.5337,
-    "3-1": 0.3024,
-    "3-2": 0.1063
-   },
-   "away_dist": {
-    "3-0": 0.0067,
-    "3-1": 0.0164,
-    "3-2": 0.0345
-   }
-  },
-  {
-   "game_id": "6628272",
-   "date": "2026-11-24",
-   "time": "7:00 PM ET",
-   "start_epoch": 1795564800,
-   "away": "Pittsburgh",
+   "game_id": "6645193",
+   "date": "2026-12-04",
+   "time": "4:30 PM ET",
+   "start_epoch": 1796419800,
+   "away": "Ga. Southern",
    "home": "Stanford",
-   "home_win": 0.1765,
-   "away_win": 0.8235,
-   "home_margin_per_set": -3.134,
-   "neutral": false,
+   "home_win": 0.827,
+   "away_win": 0.173,
+   "home_margin_per_set": 3.181,
+   "neutral": true,
    "event": null,
    "played_2026": {
-    "away": 28,
-    "home": 28
+    "away": 32,
+    "home": 31
    },
    "home_dist": {
-    "3-0": 0.0275,
-    "3-1": 0.0577,
-    "3-2": 0.0913
+    "3-0": 0.344,
+    "3-1": 0.3089,
+    "3-2": 0.1741
    },
    "away_dist": {
-    "3-0": 0.3401,
-    "3-1": 0.3081,
-    "3-2": 0.1753
+    "3-0": 0.0268,
+    "3-1": 0.0564,
+    "3-2": 0.0898
    }
   },
   {
-   "game_id": "6679185",
-   "date": "2026-11-24",
-   "time": "7:00 PM ET",
-   "start_epoch": 1795564800,
-   "away": "Belmont",
-   "home": "UNI",
-   "home_win": 0.9499,
-   "away_win": 0.0501,
-   "home_margin_per_set": 5.551,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 28
-   },
-   "home_dist": {
-    "3-0": 0.5543,
-    "3-1": 0.2969,
-    "3-2": 0.0987
-   },
-   "away_dist": {
-    "3-0": 0.0057,
-    "3-1": 0.014,
-    "3-2": 0.0304
-   }
-  },
-  {
-   "game_id": "6679375",
-   "date": "2026-11-24",
-   "time": "7:00 PM ET",
-   "start_epoch": 1795564800,
-   "away": "South Dakota St.",
-   "home": "South Dakota",
-   "home_win": 0.6642,
-   "away_win": 0.3358,
-   "home_margin_per_set": 1.43,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.209,
-    "3-1": 0.2549,
-    "3-2": 0.2003
-   },
-   "away_dist": {
-    "3-0": 0.0672,
-    "3-1": 0.1196,
-    "3-2": 0.149
-   }
-  },
-  {
-   "game_id": "6679419",
-   "date": "2026-11-24",
-   "time": "7:00 PM ET",
-   "start_epoch": 1795564800,
-   "away": "UC Davis",
-   "home": "Grand Canyon",
-   "home_win": 0.4804,
-   "away_win": 0.5196,
-   "home_margin_per_set": -0.165,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.117,
-    "3-1": 0.1793,
-    "3-2": 0.1841
-   },
-   "away_dist": {
-    "3-0": 0.1334,
-    "3-1": 0.1957,
-    "3-2": 0.1905
-   }
-  },
-  {
-   "game_id": "6679342",
-   "date": "2026-11-24",
-   "time": "8:00 PM ET",
-   "start_epoch": 1795568400,
-   "away": "Wisconsin",
-   "home": "Penn St.",
-   "home_win": 0.4906,
-   "away_win": 0.5094,
-   "home_margin_per_set": -0.08,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 28
-   },
-   "home_dist": {
-    "3-0": 0.1211,
-    "3-1": 0.1836,
-    "3-2": 0.1859
-   },
-   "away_dist": {
-    "3-0": 0.129,
-    "3-1": 0.1914,
-    "3-2": 0.189
-   }
-  },
-  {
-   "game_id": "6628047",
-   "date": "2026-11-25",
-   "time": "12:00 PM ET",
-   "start_epoch": 1795626000,
-   "away": "Texas Tech",
-   "home": "Cincinnati",
-   "home_win": 0.9238,
-   "away_win": 0.0762,
-   "home_margin_per_set": 4.832,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.49,
-    "3-1": 0.3111,
-    "3-2": 0.1227
-   },
-   "away_dist": {
-    "3-0": 0.0095,
-    "3-1": 0.0224,
-    "3-2": 0.0443
-   }
-  },
-  {
-   "game_id": "6625922",
-   "date": "2026-11-25",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795629600,
-   "away": "Miami (FL)",
-   "home": "NC State",
-   "home_win": 0.365,
-   "away_win": 0.635,
-   "home_margin_per_set": -1.164,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.0761,
-    "3-1": 0.1315,
-    "3-2": 0.1575
-   },
-   "away_dist": {
-    "3-0": 0.1914,
-    "3-1": 0.2433,
-    "3-2": 0.2003
-   }
-  },
-  {
-   "game_id": "6626358",
-   "date": "2026-11-25",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795629600,
-   "away": "Notre Dame",
-   "home": "California",
-   "home_win": 0.8014,
-   "away_win": 0.1986,
-   "home_margin_per_set": 2.857,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.3169,
-    "3-1": 0.3025,
-    "3-2": 0.182
-   },
-   "away_dist": {
-    "3-0": 0.0322,
-    "3-1": 0.0659,
-    "3-2": 0.1005
-   }
-  },
-  {
-   "game_id": "6628441",
-   "date": "2026-11-25",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795629600,
-   "away": "Wake Forest",
-   "home": "Virginia Tech",
-   "home_win": 0.339,
-   "away_win": 0.661,
-   "home_margin_per_set": -1.401,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.0681,
-    "3-1": 0.1209,
-    "3-2": 0.15
-   },
-   "away_dist": {
-    "3-0": 0.207,
-    "3-1": 0.2537,
-    "3-2": 0.2003
-   }
-  },
-  {
-   "game_id": "6626907",
-   "date": "2026-11-25",
-   "time": "1:30 PM ET",
-   "start_epoch": 1795631400,
-   "away": "BYU",
-   "home": "UCF",
-   "home_win": 0.1334,
-   "away_win": 0.8666,
-   "home_margin_per_set": -3.748,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 25,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.0191,
-    "3-1": 0.042,
-    "3-2": 0.0722
-   },
-   "away_dist": {
-    "3-0": 0.3931,
-    "3-1": 0.3154,
-    "3-2": 0.1581
-   }
-  },
-  {
-   "game_id": "6626313",
-   "date": "2026-11-25",
-   "time": "2:00 PM ET",
-   "start_epoch": 1795633200,
-   "away": "Georgia Tech",
-   "home": "SMU",
-   "home_win": 0.8559,
-   "away_win": 0.1441,
-   "home_margin_per_set": 3.585,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 28
-   },
-   "home_dist": {
-    "3-0": 0.3788,
-    "3-1": 0.3142,
-    "3-2": 0.1629
-   },
-   "away_dist": {
-    "3-0": 0.0211,
-    "3-1": 0.0458,
-    "3-2": 0.0771
-   }
-  },
-  {
-   "game_id": "6627044",
-   "date": "2026-11-25",
-   "time": "2:00 PM ET",
-   "start_epoch": 1795633200,
-   "away": "Louisville",
-   "home": "North Carolina",
-   "home_win": 0.1485,
-   "away_win": 0.8515,
-   "home_margin_per_set": -3.52,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 30,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.022,
-    "3-1": 0.0474,
-    "3-2": 0.0791
-   },
-   "away_dist": {
-    "3-0": 0.3731,
-    "3-1": 0.3135,
-    "3-2": 0.1648
-   }
-  },
-  {
-   "game_id": "6628101",
-   "date": "2026-11-25",
-   "time": "2:00 PM ET",
-   "start_epoch": 1795633200,
-   "away": "Boston College",
-   "home": "Virginia",
-   "home_win": 0.4503,
-   "away_win": 0.5497,
-   "home_margin_per_set": -0.421,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 29,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.1053,
-    "3-1": 0.1668,
-    "3-2": 0.1783
-   },
-   "away_dist": {
-    "3-0": 0.147,
-    "3-1": 0.2082,
-    "3-2": 0.1944
-   }
-  },
-  {
-   "game_id": "6624593",
-   "date": "2026-11-25",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795636800,
-   "away": "Portland",
-   "home": "Pepperdine",
-   "home_win": 0.9726,
-   "away_win": 0.0274,
-   "home_margin_per_set": 6.49,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 25,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.635,
-    "3-1": 0.2676,
-    "3-2": 0.07
-   },
-   "away_dist": {
-    "3-0": 0.0028,
-    "3-1": 0.0071,
-    "3-2": 0.0174
-   }
-  },
-  {
-   "game_id": "6625849",
-   "date": "2026-11-25",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795636800,
-   "away": "Baylor",
-   "home": "West Virginia",
-   "home_win": 0.1617,
-   "away_win": 0.8383,
-   "home_margin_per_set": -3.333,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.0245,
-    "3-1": 0.0522,
-    "3-2": 0.0849
-   },
-   "away_dist": {
-    "3-0": 0.357,
-    "3-1": 0.3112,
-    "3-2": 0.1701
-   }
-  },
-  {
-   "game_id": "6625807",
-   "date": "2026-11-25",
-   "time": "4:00 PM ET",
-   "start_epoch": 1795640400,
-   "away": "Seattle U",
-   "home": "LMU (CA)",
-   "home_win": 0.9922,
-   "away_win": 0.0078,
-   "home_margin_per_set": 8.182,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.7627,
-    "3-1": 0.1976,
-    "3-2": 0.032
-   },
-   "away_dist": {
-    "3-0": 0.0006,
-    "3-1": 0.0018,
-    "3-2": 0.0053
-   }
-  },
-  {
-   "game_id": "6626191",
-   "date": "2026-11-25",
-   "time": "4:00 PM ET",
-   "start_epoch": 1795640400,
-   "away": "Duke",
-   "home": "Syracuse",
-   "home_win": 0.1632,
-   "away_win": 0.8368,
-   "home_margin_per_set": -3.312,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.0249,
-    "3-1": 0.0528,
-    "3-2": 0.0856
-   },
-   "away_dist": {
-    "3-0": 0.3551,
-    "3-1": 0.3109,
-    "3-2": 0.1707
-   }
-  },
-  {
-   "game_id": "6626337",
-   "date": "2026-11-25",
+   "game_id": "6645174",
+   "date": "2026-12-04",
    "time": "5:00 PM ET",
-   "start_epoch": 1795644000,
-   "away": "Denver",
-   "home": "Santa Clara",
-   "home_win": 0.7511,
-   "away_win": 0.2489,
-   "home_margin_per_set": 2.288,
-   "neutral": false,
+   "start_epoch": 1796421600,
+   "away": "Yale",
+   "home": "Western Ky.",
+   "home_win": 0.6405,
+   "away_win": 0.3595,
+   "home_margin_per_set": 1.214,
+   "neutral": true,
    "event": null,
    "played_2026": {
-    "away": 28,
+    "away": 25,
+    "home": 32
+   },
+   "home_dist": {
+    "3-0": 0.1946,
+    "3-1": 0.2455,
+    "3-2": 0.2004
+   },
+   "away_dist": {
+    "3-0": 0.0743,
+    "3-1": 0.1292,
+    "3-2": 0.1559
+   }
+  },
+  {
+   "game_id": "6645177",
+   "date": "2026-12-04",
+   "time": "5:00 PM ET",
+   "start_epoch": 1796421600,
+   "away": "Colorado",
+   "home": "Illinois",
+   "home_win": 0.6203,
+   "away_win": 0.3797,
+   "home_margin_per_set": 1.033,
+   "neutral": true,
+   "event": null,
+   "played_2026": {
+    "away": 29,
+    "home": 31
+   },
+   "home_dist": {
+    "3-0": 0.183,
+    "3-1": 0.2373,
+    "3-2": 0.1999
+   },
+   "away_dist": {
+    "3-0": 0.0807,
+    "3-1": 0.1375,
+    "3-2": 0.1615
+   }
+  },
+  {
+   "game_id": "6645189",
+   "date": "2026-12-04",
+   "time": "5:00 PM ET",
+   "start_epoch": 1796421600,
+   "away": "Lipscomb",
+   "home": "Indiana",
+   "home_win": 0.8817,
+   "away_win": 0.1183,
+   "home_margin_per_set": 3.995,
+   "neutral": true,
+   "event": null,
+   "played_2026": {
+    "away": 27,
+    "home": 29
+   },
+   "home_dist": {
+    "3-0": 0.415,
+    "3-1": 0.3163,
+    "3-2": 0.1504
+   },
+   "away_dist": {
+    "3-0": 0.0164,
+    "3-1": 0.0367,
+    "3-2": 0.0652
+   }
+  },
+  {
+   "game_id": "6645197",
+   "date": "2026-12-04",
+   "time": "5:00 PM ET",
+   "start_epoch": 1796421600,
+   "away": "Georgia",
+   "home": "Minnesota",
+   "home_win": 0.8317,
+   "away_win": 0.1683,
+   "home_margin_per_set": 3.243,
+   "neutral": true,
+   "event": null,
+   "played_2026": {
+    "away": 31,
     "home": 28
    },
    "home_dist": {
-    "3-0": 0.2713,
-    "3-1": 0.287,
-    "3-2": 0.1927
+    "3-0": 0.3493,
+    "3-1": 0.3099,
+    "3-2": 0.1725
    },
    "away_dist": {
-    "3-0": 0.0438,
-    "3-1": 0.0851,
-    "3-2": 0.1199
+    "3-0": 0.0259,
+    "3-1": 0.0547,
+    "3-2": 0.0878
    }
   },
   {
-   "game_id": "6628344",
-   "date": "2026-11-25",
-   "time": "7:30 PM ET",
-   "start_epoch": 1795653000,
-   "away": "Houston",
-   "home": "Iowa St.",
-   "home_win": 0.6832,
-   "away_win": 0.3168,
-   "home_margin_per_set": 1.609,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.2213,
-    "3-1": 0.2623,
-    "3-2": 0.1996
-   },
-   "away_dist": {
-    "3-0": 0.0617,
-    "3-1": 0.1119,
-    "3-2": 0.1431
-   }
-  },
-  {
-   "game_id": "6625755",
-   "date": "2026-11-25",
-   "time": "8:00 PM ET",
-   "start_epoch": 1795654800,
-   "away": "Kansas",
-   "home": "Arizona",
-   "home_win": 0.0545,
-   "away_win": 0.9455,
-   "home_margin_per_set": -5.411,
+   "game_id": "6645170",
+   "date": "2026-12-04",
+   "time": "5:30 PM ET",
+   "start_epoch": 1796423400,
+   "away": "Pepperdine",
+   "home": "Texas",
+   "home_win": 0.8515,
+   "away_win": 0.1485,
+   "home_margin_per_set": 3.52,
    "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.0063,
-    "3-1": 0.0154,
-    "3-2": 0.0328
-   },
-   "away_dist": {
-    "3-0": 0.5419,
-    "3-1": 0.3003,
-    "3-2": 0.1032
-   }
-  },
-  {
-   "game_id": "6640208",
-   "date": "2026-11-25",
-   "time": "8:00 PM ET",
-   "start_epoch": 1795654800,
-   "away": "San Diego",
-   "home": "San Francisco",
-   "home_win": 0.026,
-   "away_win": 0.974,
-   "home_margin_per_set": -6.564,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.0026,
-    "3-1": 0.0068,
-    "3-2": 0.0166
-   },
-   "away_dist": {
-    "3-0": 0.6411,
-    "3-1": 0.2649,
-    "3-2": 0.068
-   }
-  },
-  {
-   "game_id": "6627538",
-   "date": "2026-11-25",
-   "time": "9:00 PM ET",
-   "start_epoch": 1795658400,
-   "away": "Kansas St.",
-   "home": "Arizona St.",
-   "home_win": 0.9705,
-   "away_win": 0.0295,
-   "home_margin_per_set": 6.381,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 24,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.6259,
-    "3-1": 0.2715,
-    "3-2": 0.0731
-   },
-   "away_dist": {
-    "3-0": 0.003,
-    "3-1": 0.0078,
-    "3-2": 0.0187
-   }
-  },
-  {
-   "game_id": "6628513",
-   "date": "2026-11-25",
-   "time": "9:00 PM ET",
-   "start_epoch": 1795658400,
-   "away": "TCU",
-   "home": "Utah",
-   "home_win": 0.4556,
-   "away_win": 0.5444,
-   "home_margin_per_set": -0.376,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.1073,
-    "3-1": 0.169,
-    "3-2": 0.1793
-   },
-   "away_dist": {
-    "3-0": 0.1445,
-    "3-1": 0.206,
-    "3-2": 0.1938
-   }
-  },
-  {
-   "game_id": "6625851",
-   "date": "2026-11-27",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795802400,
-   "away": "Baylor",
-   "home": "Cincinnati",
-   "home_win": 0.2614,
-   "away_win": 0.7386,
-   "home_margin_per_set": -2.156,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.0469,
-    "3-1": 0.09,
-    "3-2": 0.1245
-   },
-   "away_dist": {
-    "3-0": 0.2612,
-    "3-1": 0.2827,
-    "3-2": 0.1946
-   }
-  },
-  {
-   "game_id": "6625923",
-   "date": "2026-11-27",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795802400,
-   "away": "North Carolina",
-   "home": "Miami (FL)",
-   "home_win": 0.3548,
-   "away_win": 0.6452,
-   "home_margin_per_set": -1.257,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 26,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.0729,
-    "3-1": 0.1273,
-    "3-2": 0.1546
-   },
-   "away_dist": {
-    "3-0": 0.1974,
-    "3-1": 0.2474,
-    "3-2": 0.2004
-   }
-  },
-  {
-   "game_id": "6627025",
-   "date": "2026-11-27",
-   "time": "1:30 PM ET",
-   "start_epoch": 1795804200,
-   "away": "Utah",
-   "home": "UCF",
-   "home_win": 0.3973,
-   "away_win": 0.6027,
-   "home_margin_per_set": -0.878,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.0865,
-    "3-1": 0.1448,
-    "3-2": 0.166
-   },
-   "away_dist": {
-    "3-0": 0.1735,
-    "3-1": 0.2302,
-    "3-2": 0.199
-   }
-  },
-  {
-   "game_id": "6626585",
-   "date": "2026-11-27",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795809600,
-   "away": "Texas Tech",
-   "home": "West Virginia",
-   "home_win": 0.8605,
-   "away_win": 0.1395,
-   "home_margin_per_set": 3.654,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 28,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.3849,
-    "3-1": 0.3148,
-    "3-2": 0.1609
-   },
-   "away_dist": {
-    "3-0": 0.0203,
-    "3-1": 0.0442,
-    "3-2": 0.075
-   }
-  },
-  {
-   "game_id": "6628234",
-   "date": "2026-11-27",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795809600,
-   "away": "Iowa St.",
-   "home": "Colorado",
-   "home_win": 0.6789,
-   "away_win": 0.3211,
-   "home_margin_per_set": 1.568,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.2184,
-    "3-1": 0.2607,
-    "3-2": 0.1998
-   },
-   "away_dist": {
-    "3-0": 0.0629,
-    "3-1": 0.1137,
-    "3-2": 0.1445
-   }
-  },
-  {
-   "game_id": "6628402",
-   "date": "2026-11-27",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795809600,
-   "away": "Clemson",
-   "home": "Wake Forest",
-   "home_win": 0.6662,
-   "away_win": 0.3338,
-   "home_margin_per_set": 1.449,
-   "neutral": false,
    "event": null,
    "played_2026": {
     "away": 30,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.2103,
-    "3-1": 0.2557,
-    "3-2": 0.2002
-   },
-   "away_dist": {
-    "3-0": 0.0666,
-    "3-1": 0.1188,
-    "3-2": 0.1484
-   }
-  },
-  {
-   "game_id": "6627540",
-   "date": "2026-11-27",
-   "time": "8:00 PM ET",
-   "start_epoch": 1795827600,
-   "away": "Kansas St.",
-   "home": "Arizona",
-   "home_win": 0.4204,
-   "away_win": 0.5796,
-   "home_margin_per_set": -0.678,
-   "neutral": true,
-   "event": null,
-   "played_2026": {
-    "away": 24,
-    "home": 27
-   },
-   "home_dist": {
-    "3-0": 0.0944,
-    "3-1": 0.1543,
-    "3-2": 0.1716
-   },
-   "away_dist": {
-    "3-0": 0.1615,
-    "3-1": 0.2207,
-    "3-2": 0.1974
-   }
-  },
-  {
-   "game_id": "6626909",
-   "date": "2026-11-27",
-   "time": "8:30 PM ET",
-   "start_epoch": 1795829400,
-   "away": "TCU",
-   "home": "BYU",
-   "home_win": 0.77,
-   "away_win": 0.23,
-   "home_margin_per_set": 2.494,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
     "home": 25
    },
    "home_dist": {
-    "3-0": 0.2875,
-    "3-1": 0.2932,
-    "3-2": 0.1893
+    "3-0": 0.3731,
+    "3-1": 0.3135,
+    "3-2": 0.1649
    },
    "away_dist": {
-    "3-0": 0.0393,
-    "3-1": 0.0778,
-    "3-2": 0.1128
+    "3-0": 0.022,
+    "3-1": 0.0475,
+    "3-2": 0.0791
    }
   },
   {
-   "game_id": "6625756",
-   "date": "2026-11-27",
-   "time": "9:00 PM ET",
-   "start_epoch": 1795831200,
-   "away": "Kansas",
-   "home": "Arizona St.",
-   "home_win": 0.6874,
-   "away_win": 0.3126,
-   "home_margin_per_set": 1.648,
+   "game_id": "6645206",
+   "date": "2026-12-04",
+   "time": "6:30 PM ET",
+   "start_epoch": 1796427000,
+   "away": "North Carolina",
+   "home": "Tennessee",
+   "home_win": 0.7323,
+   "away_win": 0.2677,
+   "home_margin_per_set": 2.091,
    "neutral": false,
    "event": null,
    "played_2026": {
-    "away": 26,
-    "home": 27
+    "away": 30,
+    "home": 30
    },
    "home_dist": {
-    "3-0": 0.224,
-    "3-1": 0.2639,
-    "3-2": 0.1994
+    "3-0": 0.2564,
+    "3-1": 0.2805,
+    "3-2": 0.1954
    },
    "away_dist": {
-    "3-0": 0.0605,
-    "3-1": 0.1103,
-    "3-2": 0.1418
+    "3-0": 0.0485,
+    "3-1": 0.0925,
+    "3-2": 0.1267
    }
   },
   {
-   "game_id": "6626315",
-   "date": "2026-11-28",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795888800,
-   "away": "SMU",
-   "home": "Louisville",
-   "home_win": 0.6717,
-   "away_win": 0.3283,
-   "home_margin_per_set": 1.5,
-   "neutral": true,
+   "game_id": "6645187",
+   "date": "2026-12-04",
+   "time": "7:00 PM ET",
+   "start_epoch": 1796428800,
+   "away": "American",
+   "home": "Purdue",
+   "home_win": 0.9115,
+   "away_win": 0.0885,
+   "home_margin_per_set": 4.558,
+   "neutral": false,
    "event": null,
    "played_2026": {
     "away": 28,
     "home": 30
    },
    "home_dist": {
-    "3-0": 0.2137,
-    "3-1": 0.2578,
-    "3-2": 0.2001
+    "3-0": 0.4654,
+    "3-1": 0.3142,
+    "3-2": 0.1319
    },
    "away_dist": {
-    "3-0": 0.065,
-    "3-1": 0.1166,
-    "3-2": 0.1467
+    "3-0": 0.0114,
+    "3-1": 0.0265,
+    "3-2": 0.0506
    }
   },
   {
-   "game_id": "6626359",
-   "date": "2026-11-28",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795888800,
-   "away": "Syracuse",
-   "home": "Notre Dame",
-   "home_win": 0.8012,
-   "away_win": 0.1988,
-   "home_margin_per_set": 2.855,
+   "game_id": "6645192",
+   "date": "2026-12-04",
+   "time": "7:00 PM ET",
+   "start_epoch": 1796428800,
+   "away": "Florida A&M",
+   "home": "Florida",
+   "home_win": 0.9994,
+   "away_win": 0.0006,
+   "home_margin_per_set": 10.964,
    "neutral": false,
    "event": null,
    "played_2026": {
-    "away": 27,
+    "away": 33,
     "home": 27
    },
    "home_dist": {
-    "3-0": 0.3167,
-    "3-1": 0.3025,
-    "3-2": 0.182
+    "3-0": 0.9045,
+    "3-1": 0.0893,
+    "3-2": 0.0056
    },
    "away_dist": {
-    "3-0": 0.0323,
-    "3-1": 0.066,
-    "3-2": 0.1005
+    "3-0": 0.0,
+    "3-1": 0.0001,
+    "3-2": 0.0005
    }
   },
   {
-   "game_id": "6627401",
-   "date": "2026-11-28",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795888800,
-   "away": "NC State",
+   "game_id": "6645207",
+   "date": "2026-12-04",
+   "time": "7:00 PM ET",
+   "start_epoch": 1796428800,
+   "away": "Marquette",
+   "home": "Louisville",
+   "home_win": 0.912,
+   "away_win": 0.088,
+   "home_margin_per_set": 4.569,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 30,
+    "home": 34
+   },
+   "home_dist": {
+    "3-0": 0.4664,
+    "3-1": 0.3141,
+    "3-2": 0.1315
+   },
+   "away_dist": {
+    "3-0": 0.0113,
+    "3-1": 0.0263,
+    "3-2": 0.0503
+   }
+  },
+  {
+   "game_id": "6645208",
+   "date": "2026-12-04",
+   "time": "7:00 PM ET",
+   "start_epoch": 1796428800,
+   "away": "Washington",
+   "home": "Kentucky",
+   "home_win": 0.9216,
+   "away_win": 0.0784,
+   "home_margin_per_set": 4.781,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 30,
+    "home": 30
+   },
+   "home_dist": {
+    "3-0": 0.4854,
+    "3-1": 0.3118,
+    "3-2": 0.1244
+   },
+   "away_dist": {
+    "3-0": 0.0098,
+    "3-1": 0.0231,
+    "3-2": 0.0455
+   }
+  },
+  {
+   "game_id": "6645215",
+   "date": "2026-12-04",
+   "time": "7:00 PM ET",
+   "start_epoch": 1796428800,
+   "away": "Michigan St.",
    "home": "Pittsburgh",
-   "home_win": 0.9885,
-   "away_win": 0.0115,
-   "home_margin_per_set": 7.685,
+   "home_win": 0.9225,
+   "away_win": 0.0775,
+   "home_margin_per_set": 4.801,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 32,
+    "home": 32
+   },
+   "home_dist": {
+    "3-0": 0.4872,
+    "3-1": 0.3115,
+    "3-2": 0.1237
+   },
+   "away_dist": {
+    "3-0": 0.0097,
+    "3-1": 0.0228,
+    "3-2": 0.045
+   }
+  },
+  {
+   "game_id": "6645175",
+   "date": "2026-12-04",
+   "time": "7:30 PM ET",
+   "start_epoch": 1796430600,
+   "away": "Fairfield",
+   "home": "Penn St.",
+   "home_win": 0.9692,
+   "away_win": 0.0308,
+   "home_margin_per_set": 6.315,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 32,
+    "home": 30
+   },
+   "home_dist": {
+    "3-0": 0.6203,
+    "3-1": 0.2738,
+    "3-2": 0.075
+   },
+   "away_dist": {
+    "3-0": 0.0032,
+    "3-1": 0.0082,
+    "3-2": 0.0195
+   }
+  },
+  {
+   "game_id": "6645196",
+   "date": "2026-12-04",
+   "time": "7:30 PM ET",
+   "start_epoch": 1796430600,
+   "away": "Tulsa",
+   "home": "Kansas",
+   "home_win": 0.8405,
+   "away_win": 0.1595,
+   "home_margin_per_set": 3.363,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 31,
+    "home": 29
+   },
+   "home_dist": {
+    "3-0": 0.3596,
+    "3-1": 0.3116,
+    "3-2": 0.1693
+   },
+   "away_dist": {
+    "3-0": 0.0241,
+    "3-1": 0.0514,
+    "3-2": 0.084
+   }
+  },
+  {
+   "game_id": "6645171",
+   "date": "2026-12-04",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796432400,
+   "away": "Towson",
+   "home": "TCU",
+   "home_win": 0.9517,
+   "away_win": 0.0483,
+   "home_margin_per_set": 5.613,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 30,
+    "home": 30
+   },
+   "home_dist": {
+    "3-0": 0.5598,
+    "3-1": 0.2953,
+    "3-2": 0.0966
+   },
+   "away_dist": {
+    "3-0": 0.0054,
+    "3-1": 0.0134,
+    "3-2": 0.0294
+   }
+  },
+  {
+   "game_id": "6645176",
+   "date": "2026-12-04",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796432400,
+   "away": "UIW",
+   "home": "SMU",
+   "home_win": 0.9875,
+   "away_win": 0.0125,
+   "home_margin_per_set": 7.573,
    "neutral": false,
    "event": null,
    "played_2026": {
     "away": 29,
-    "home": 28
+    "home": 31
    },
    "home_dist": {
-    "3-0": 0.7281,
-    "3-1": 0.2192,
-    "3-2": 0.0412
+    "3-0": 0.7199,
+    "3-1": 0.2241,
+    "3-2": 0.0435
+   },
+   "away_dist": {
+    "3-0": 0.0011,
+    "3-1": 0.003,
+    "3-2": 0.0084
+   }
+  },
+  {
+   "game_id": "6645188",
+   "date": "2026-12-04",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796432400,
+   "away": "Belmont",
+   "home": "Vanderbilt",
+   "home_win": 0.951,
+   "away_win": 0.049,
+   "home_margin_per_set": 5.589,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 30,
+    "home": 27
+   },
+   "home_dist": {
+    "3-0": 0.5577,
+    "3-1": 0.2959,
+    "3-2": 0.0974
+   },
+   "away_dist": {
+    "3-0": 0.0055,
+    "3-1": 0.0137,
+    "3-2": 0.0298
+   }
+  },
+  {
+   "game_id": "6645200",
+   "date": "2026-12-04",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796432400,
+   "away": "Miami (FL)",
+   "home": "Nebraska",
+   "home_win": 0.9882,
+   "away_win": 0.0118,
+   "home_margin_per_set": 7.654,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 31,
+    "home": 33
+   },
+   "home_dist": {
+    "3-0": 0.7259,
+    "3-1": 0.2206,
+    "3-2": 0.0418
    },
    "away_dist": {
     "3-0": 0.001,
-    "3-1": 0.0027,
-    "3-2": 0.0077
+    "3-1": 0.0028,
+    "3-2": 0.0079
    }
   },
   {
-   "game_id": "6628102",
-   "date": "2026-11-28",
-   "time": "1:00 PM ET",
-   "start_epoch": 1795888800,
-   "away": "California",
-   "home": "Boston College",
-   "home_win": 0.2548,
-   "away_win": 0.7452,
-   "home_margin_per_set": -2.225,
+   "game_id": "6645205",
+   "date": "2026-12-04",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796432400,
+   "away": "UCLA",
+   "home": "Arizona St.",
+   "home_win": 0.8583,
+   "away_win": 0.1417,
+   "home_margin_per_set": 3.62,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 31,
+    "home": 31
+   },
+   "home_dist": {
+    "3-0": 0.3819,
+    "3-1": 0.3145,
+    "3-2": 0.1619
+   },
+   "away_dist": {
+    "3-0": 0.0207,
+    "3-1": 0.045,
+    "3-2": 0.076
+   }
+  },
+  {
+   "game_id": "6645211",
+   "date": "2026-12-04",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796432400,
+   "away": "Creighton",
+   "home": "Wisconsin",
+   "home_win": 0.7179,
+   "away_win": 0.2821,
+   "home_margin_per_set": 1.946,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 32,
+    "home": 32
+   },
+   "home_dist": {
+    "3-0": 0.2455,
+    "3-1": 0.2753,
+    "3-2": 0.1971
+   },
+   "away_dist": {
+    "3-0": 0.0522,
+    "3-1": 0.0981,
+    "3-2": 0.1317
+   }
+  },
+  {
+   "game_id": "6645202",
+   "date": "2026-12-04",
+   "time": "9:00 PM ET",
+   "start_epoch": 1796436000,
+   "away": "Missouri",
+   "home": "Oregon",
+   "home_win": 0.6701,
+   "away_win": 0.3299,
+   "home_margin_per_set": 1.485,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 31,
+    "home": 30
+   },
+   "home_dist": {
+    "3-0": 0.2127,
+    "3-1": 0.2572,
+    "3-2": 0.2001
+   },
+   "away_dist": {
+    "3-0": 0.0655,
+    "3-1": 0.1172,
+    "3-2": 0.1472
+   }
+  },
+  {
+   "game_id": "6645213",
+   "date": "2026-12-04",
+   "time": "9:00 PM ET",
+   "start_epoch": 1796436000,
+   "away": "Texas A&M",
+   "home": "BYU",
+   "home_win": 0.6748,
+   "away_win": 0.3252,
+   "home_margin_per_set": 1.529,
    "neutral": false,
    "event": null,
    "played_2026": {
     "away": 29,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.0453,
-    "3-1": 0.0874,
-    "3-2": 0.1221
-   },
-   "away_dist": {
-    "3-0": 0.2665,
-    "3-1": 0.285,
-    "3-2": 0.1936
-   }
-  },
-  {
-   "game_id": "6624861",
-   "date": "2026-11-28",
-   "time": "2:00 PM ET",
-   "start_epoch": 1795892400,
-   "away": "High Point",
-   "home": "Minnesota",
-   "home_win": 0.9189,
-   "away_win": 0.0811,
-   "home_margin_per_set": 4.72,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
-    "home": 26
-   },
-   "home_dist": {
-    "3-0": 0.4799,
-    "3-1": 0.3125,
-    "3-2": 0.1265
-   },
-   "away_dist": {
-    "3-0": 0.0102,
-    "3-1": 0.024,
-    "3-2": 0.0468
-   }
-  },
-  {
-   "game_id": "6628206",
-   "date": "2026-11-28",
-   "time": "2:00 PM ET",
-   "start_epoch": 1795892400,
-   "away": "Virginia",
-   "home": "Florida St.",
-   "home_win": 0.8352,
-   "away_win": 0.1648,
-   "home_margin_per_set": 3.29,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
-    "home": 29
-   },
-   "home_dist": {
-    "3-0": 0.3533,
-    "3-1": 0.3106,
-    "3-2": 0.1712
-   },
-   "away_dist": {
-    "3-0": 0.0252,
-    "3-1": 0.0534,
-    "3-2": 0.0863
-   }
-  },
-  {
-   "game_id": "6626192",
-   "date": "2026-11-28",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795896000,
-   "away": "Virginia Tech",
-   "home": "Duke",
-   "home_win": 0.8183,
-   "away_win": 0.1817,
-   "home_margin_per_set": 3.067,
-   "neutral": false,
-   "event": null,
-   "played_2026": {
-    "away": 27,
     "home": 28
    },
    "home_dist": {
-    "3-0": 0.3344,
-    "3-1": 0.3069,
-    "3-2": 0.177
+    "3-0": 0.2158,
+    "3-1": 0.2591,
+    "3-2": 0.2
    },
    "away_dist": {
-    "3-0": 0.0286,
-    "3-1": 0.0596,
-    "3-2": 0.0935
+    "3-0": 0.0641,
+    "3-1": 0.1153,
+    "3-2": 0.1457
    }
   },
   {
-   "game_id": "6628212",
-   "date": "2026-11-28",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795896000,
-   "away": "Seattle U",
-   "home": "Pepperdine",
-   "home_win": 0.9976,
-   "away_win": 0.0024,
-   "home_margin_per_set": 9.538,
+   "game_id": "6645203",
+   "date": "2026-12-05",
+   "time": "6:00 PM ET",
+   "start_epoch": 1796511600,
+   "away": "Penn St.",
+   "home": "Yale",
+   "home_win": 0.1956,
+   "away_win": 0.8044,
+   "home_margin_per_set": -2.893,
    "neutral": false,
    "event": null,
    "played_2026": {
-    "away": 26,
-    "home": 27
+    "away": 30,
+    "home": 25
    },
    "home_dist": {
-    "3-0": 0.8428,
-    "3-1": 0.1401,
-    "3-2": 0.0147
+    "3-0": 0.0316,
+    "3-1": 0.0648,
+    "3-2": 0.0993
    },
    "away_dist": {
-    "3-0": 0.0002,
-    "3-1": 0.0005,
-    "3-2": 0.0017
+    "3-0": 0.3199,
+    "3-1": 0.3033,
+    "3-2": 0.1811
    }
   },
   {
-   "game_id": "6628273",
-   "date": "2026-11-28",
-   "time": "3:00 PM ET",
-   "start_epoch": 1795896000,
+   "game_id": "6645209",
+   "date": "2026-12-05",
+   "time": "6:00 PM ET",
+   "start_epoch": 1796511600,
+   "away": "Purdue",
+   "home": "Eastern Ky.",
+   "home_win": 0.2197,
+   "away_win": 0.7803,
+   "home_margin_per_set": -2.609,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 30,
+    "home": 31
+   },
+   "home_dist": {
+    "3-0": 0.0369,
+    "3-1": 0.0739,
+    "3-2": 0.1089
+   },
+   "away_dist": {
+    "3-0": 0.2967,
+    "3-1": 0.2964,
+    "3-2": 0.1871
+   }
+  },
+  {
+   "game_id": "6645212",
+   "date": "2026-12-05",
+   "time": "7:00 PM ET",
+   "start_epoch": 1796515200,
    "away": "Stanford",
-   "home": "Georgia Tech",
-   "home_win": 0.3394,
-   "away_win": 0.6606,
-   "home_margin_per_set": -1.397,
+   "home": "Florida",
+   "home_win": 0.6587,
+   "away_win": 0.3413,
+   "home_margin_per_set": 1.38,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 31,
+    "home": 27
+   },
+   "home_dist": {
+    "3-0": 0.2056,
+    "3-1": 0.2528,
+    "3-2": 0.2004
+   },
+   "away_dist": {
+    "3-0": 0.0688,
+    "3-1": 0.1218,
+    "3-2": 0.1506
+   }
+  },
+  {
+   "game_id": "6645214",
+   "date": "2026-12-05",
+   "time": "7:00 PM ET",
+   "start_epoch": 1796515200,
+   "away": "Minnesota",
+   "home": "Kansas",
+   "home_win": 0.5129,
+   "away_win": 0.4871,
+   "home_margin_per_set": 0.109,
    "neutral": false,
    "event": null,
    "played_2026": {
@@ -1515,68 +732,95 @@
     "home": 29
    },
    "home_dist": {
-    "3-0": 0.0683,
-    "3-1": 0.1211,
-    "3-2": 0.1501
+    "3-0": 0.1305,
+    "3-1": 0.1929,
+    "3-2": 0.1895
    },
    "away_dist": {
-    "3-0": 0.2067,
-    "3-1": 0.2535,
-    "3-2": 0.2003
+    "3-0": 0.1197,
+    "3-1": 0.1821,
+    "3-2": 0.1853
    }
   },
   {
-   "game_id": "6624594",
-   "date": "2026-11-28",
-   "time": "4:00 PM ET",
-   "start_epoch": 1795899600,
-   "away": "Portland",
-   "home": "LMU (CA)",
-   "home_win": 0.9358,
-   "away_win": 0.0642,
-   "home_margin_per_set": 5.134,
+   "game_id": "6645201",
+   "date": "2026-12-05",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796518800,
+   "away": "TCU",
+   "home": "Texas",
+   "home_win": 0.7455,
+   "away_win": 0.2545,
+   "home_margin_per_set": 2.229,
    "neutral": false,
    "event": null,
    "played_2026": {
-    "away": 25,
-    "home": 27
+    "away": 30,
+    "home": 25
    },
    "home_dist": {
-    "3-0": 0.5171,
-    "3-1": 0.3061,
-    "3-2": 0.1125
+    "3-0": 0.2668,
+    "3-1": 0.2851,
+    "3-2": 0.1936
    },
    "away_dist": {
-    "3-0": 0.0077,
-    "3-1": 0.0185,
-    "3-2": 0.038
+    "3-0": 0.0452,
+    "3-1": 0.0873,
+    "3-2": 0.122
    }
   },
   {
-   "game_id": "6625088",
-   "date": "2026-11-28",
-   "time": "5:00 PM ET",
-   "start_epoch": 1795903200,
-   "away": "Saint Mary's (CA)",
-   "home": "Pacific",
-   "home_win": 0.0586,
-   "away_win": 0.9414,
-   "home_margin_per_set": -5.289,
+   "game_id": "6645204",
+   "date": "2026-12-05",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796518800,
+   "away": "Illinois",
+   "home": "SMU",
+   "home_win": 0.8069,
+   "away_win": 0.1931,
+   "home_margin_per_set": 2.924,
+   "neutral": false,
+   "event": null,
+   "played_2026": {
+    "away": 31,
+    "home": 31
+   },
+   "home_dist": {
+    "3-0": 0.3225,
+    "3-1": 0.304,
+    "3-2": 0.1804
+   },
+   "away_dist": {
+    "3-0": 0.031,
+    "3-1": 0.0639,
+    "3-2": 0.0982
+   }
+  },
+  {
+   "game_id": "6645210",
+   "date": "2026-12-05",
+   "time": "8:00 PM ET",
+   "start_epoch": 1796518800,
+   "away": "Indiana",
+   "home": "Vanderbilt",
+   "home_win": 0.5815,
+   "away_win": 0.4185,
+   "home_margin_per_set": 0.694,
    "neutral": false,
    "event": null,
    "played_2026": {
     "away": 29,
-    "home": 29
+    "home": 27
    },
    "home_dist": {
-    "3-0": 0.0069,
-    "3-1": 0.0167,
-    "3-2": 0.035
+    "3-0": 0.1625,
+    "3-1": 0.2214,
+    "3-2": 0.1976
    },
    "away_dist": {
-    "3-0": 0.5311,
-    "3-1": 0.303,
-    "3-2": 0.1073
+    "3-0": 0.0938,
+    "3-1": 0.1535,
+    "3-2": 0.1712
    }
   }
  ]
