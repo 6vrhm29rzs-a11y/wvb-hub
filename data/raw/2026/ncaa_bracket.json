@@ -5,7 +5,7 @@
   "championship_id": 6428,
   "source": "https://ncaa-api.henrygd.me/brackets/volleyball-women/d1/2026",
   "source_tier": "OFFICIAL",
-  "fetched_utc": "2026-12-05T04:15:31Z",
+  "fetched_utc": "2026-12-05T15:13:30Z",
   "rounds": {
    "1": "First Round",
    "2": "Second Round",
@@ -1284,8 +1284,8 @@
    "next": 307,
    "next_side": "Bottom",
    "gid": "6645213",
-   "state": "I",
-   "period": "4TH SET",
+   "state": "F",
+   "period": "FINAL",
    "start_epoch": 1796436000,
    "start_date": "12/04/2026",
    "teams": [
@@ -1299,8 +1299,8 @@
     {
      "team": "BYU",
      "seed": 3,
-     "score": 2,
-     "winner": false,
+     "score": 3,
+     "winner": true,
      "top": false
     }
    ]
@@ -1505,7 +1505,15 @@
    "period": "",
    "start_epoch": null,
    "start_date": "",
-   "teams": []
+   "teams": [
+    {
+     "team": "BYU",
+     "seed": 3,
+     "score": null,
+     "winner": false,
+     "top": false
+    }
+   ]
   },
   {
    "slot": 308,
