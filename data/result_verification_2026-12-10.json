@@ -1,0 +1,77 @@
+{
+ "date": "2026-12-10",
+ "generated_utc": "2026-12-11T02:38:16Z",
+ "counts": {
+  "CORROBORATED_ONE": 1,
+  "VERIFIED_BOTH": 2
+ },
+ "matches": [
+  {
+   "gid": "6645218",
+   "date": "2026-12-10",
+   "canonical": "SMU def. Arizona St. 3-2",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "SMU": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://smumustangs.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "seed [#8] Arizona State"
+     ]
+    },
+    "Arizona St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://thesundevils.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=19&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Arizona St. L 2-3 vs SMU",
+     "opponent_source": "SMU",
+     "site_says": "Neutral",
+     "surface": "wmt_api"
+    }
+   }
+  },
+  {
+   "gid": "6645219",
+   "date": "2026-12-10",
+   "canonical": "Louisville def. Tennessee 3-2",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Louisville": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gocards.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Louisville W 3-2 vs Tennessee",
+     "opponent_source": "Tennessee",
+     "site_says": "Home"
+    },
+    "Tennessee": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://utsports.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Tennessee L 2-3 vs Louisville",
+     "opponent_source": "Louisville",
+     "site_says": "Away"
+    }
+   }
+  },
+  {
+   "gid": "6645223",
+   "date": "2026-12-10",
+   "canonical": "Pittsburgh def. Kansas 3-0",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Pittsburgh": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://pittsburghpanthers.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Pittsburgh W 3-0 vs Kansas",
+     "opponent_source": "Kansas",
+     "site_says": "Home"
+    },
+    "Kansas": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://kuathletics.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Kansas L 0-3 vs Pittsburgh",
+     "opponent_source": "Pittsburgh",
+     "site_says": "Away"
+    }
+   }
+  }
+ ]
+}
