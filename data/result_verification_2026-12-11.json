@@ -1,0 +1,81 @@
+{
+ "date": "2026-12-11",
+ "generated_utc": "2026-12-12T02:29:48Z",
+ "counts": {
+  "CORROBORATED_ONE": 3
+ },
+ "matches": [
+  {
+   "gid": "6645221",
+   "date": "2026-12-11",
+   "canonical": "Wisconsin def. Indiana 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Wisconsin": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://uwbadgers.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Wisconsin W 3-0 vs Indiana",
+     "opponent_source": "Indiana",
+     "site_says": "Neutral"
+    },
+    "Indiana": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://iuhoosiers.com/sports/womens-volleyball/schedule/text",
+     "rows_on_date": [
+      "(2) Wisconsin"
+     ]
+    }
+   }
+  },
+  {
+   "gid": "6645220",
+   "date": "2026-12-11",
+   "canonical": "Kentucky def. Purdue 3-0",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Kentucky": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://ukathletics.com/sports/wvball/schedule/",
+     "rows_on_date": []
+    },
+    "Purdue": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://purduesports.com/sports/volleyball/schedule",
+     "assertion": "Purdue L 0-3 vs Kentucky",
+     "opponent_source": "Kentucky",
+     "site_says": null,
+     "surface": "modern_card"
+    }
+   }
+  },
+  {
+   "gid": "6645217",
+   "date": "2026-12-11",
+   "canonical": "Penn St. def. Oregon 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Penn St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gopsusports.com/sports/womens-volleyball/schedule",
+     "assertion": "Penn St. W 3-1 vs Oregon",
+     "opponent_source": "Oregon",
+     "site_says": null,
+     "surface": "modern_card"
+    },
+    "Oregon": {
+     "state": "NOT_POSTED",
+     "url": "https://goducks.com/sports/womens-volleyball/schedule/text",
+     "row": [
+      "Dec 11 (Fri)",
+      "3:30 PM",
+      "Neutral",
+      "#9 Penn State",
+      "Lincoln, NE",
+      "NCAA Tounament Regionals",
+      "-"
+     ]
+    }
+   }
+  }
+ ]
+}
