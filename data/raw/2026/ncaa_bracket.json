@@ -5,7 +5,7 @@
   "championship_id": 6428,
   "source": "https://ncaa-api.henrygd.me/brackets/volleyball-women/d1/2026",
   "source_tier": "OFFICIAL",
-  "fetched_utc": "2026-12-13T04:04:18Z",
+  "fetched_utc": "2026-12-13T11:31:23Z",
   "rounds": {
    "1": "First Round",
    "2": "Second Round",
@@ -1620,8 +1620,8 @@
    "next": 501,
    "next_side": "Bottom",
    "gid": "6645225",
-   "state": "I",
-   "period": "4TH SET",
+   "state": "F",
+   "period": "FINAL",
    "start_epoch": 1797127200,
    "start_date": "12/12/2026",
    "teams": [
@@ -1635,8 +1635,8 @@
     {
      "team": "Louisville",
      "seed": 1,
-     "score": 1,
-     "winner": false,
+     "score": 3,
+     "winner": true,
      "top": false
     }
    ]
@@ -1708,7 +1708,15 @@
    "period": "",
    "start_epoch": 1797483600,
    "start_date": "12/17/2026",
-   "teams": []
+   "teams": [
+    {
+     "team": "Louisville",
+     "seed": 1,
+     "score": null,
+     "winner": false,
+     "top": false
+    }
+   ]
   },
   {
    "slot": 502,
