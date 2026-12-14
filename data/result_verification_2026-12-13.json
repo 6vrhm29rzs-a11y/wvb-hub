@@ -1,0 +1,54 @@
+{
+ "date": "2026-12-13",
+ "generated_utc": "2026-12-14T00:52:56Z",
+ "counts": {
+  "CORROBORATED_ONE": 1,
+  "VERIFIED_BOTH": 1
+ },
+ "matches": [
+  {
+   "gid": "6645226",
+   "date": "2026-12-13",
+   "canonical": "Wisconsin def. Kentucky 3-1",
+   "verdict": "CORROBORATED_ONE",
+   "schools": {
+    "Wisconsin": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://uwbadgers.com/sports/womens-volleyball/schedule/text",
+     "assertion": "Wisconsin W 3-1 vs Kentucky",
+     "opponent_source": "Kentucky",
+     "site_says": "Neutral"
+    },
+    "Kentucky": {
+     "state": "EVENT_NOT_FOUND",
+     "url": "https://ukathletics.com/sports/wvball/schedule/",
+     "rows_on_date": []
+    }
+   }
+  },
+  {
+   "gid": "6645224",
+   "date": "2026-12-13",
+   "canonical": "Penn St. def. Nebraska 3-2",
+   "verdict": "VERIFIED_BOTH",
+   "schools": {
+    "Penn St.": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://gopsusports.com/sports/womens-volleyball/schedule",
+     "assertion": "Penn St. W 3-2 vs Nebraska",
+     "opponent_source": "Nebraska",
+     "site_says": null,
+     "surface": "modern_card"
+    },
+    "Nebraska": {
+     "state": "AGREE_COMPLETE",
+     "url": "https://huskers.com/website-api/schedule-events?filter%5Bschedule.sport_id%5D=16&filter%5Bpast%5D=true&per_page=25&sort=-datetime&include=opponent,scheduleEventResult",
+     "assertion": "Nebraska L 2-3 vs Penn State",
+     "opponent_source": "Penn State",
+     "site_says": "Home",
+     "surface": "wmt_api"
+    }
+   }
+  }
+ ]
+}
